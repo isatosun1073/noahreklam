@@ -643,7 +643,7 @@ def build_works(F):
         for f in m["f"]:
             o = F["ORAN"].get(f["i"], .5625)
             gor = f"/assets/ana/d/{f['i']}.webp"
-            ac = f'data-is="{f["i"]}"' + ("" if f.get("g") else f' data-film="{f["d"]}"')
+            ac = f'data-is="{f["i"]}"' + ("" if f.get("g") else ' data-film')
             btn += f'<button {ac} data-ad="{esc(m["ad"])}" data-t="{esc(f["t"])}" data-o="{o}" style="--o:{o}"{" class=yt" if o > 1 else ""}><span class="r"><img src="{gor}" alt="" loading="lazy">{"" if f.get("g") else OYNAT}</span>{esc(f["t"])}</button>'
         bol += f'<section class="mk" id="{m["k"]}" style="--z:{D["z"]};--y:{D["y"]}"><div class="wrap"><h2>{esc(m["ad"])}</h2><p class="is-ne">{esc(m["is"])}</p><div class="fls">{btn}</div></div></section>'
     etiket = "".join(f'<li>{f"""<img src="/assets/ana/c/e-{r["k"]}.webp" alt="" loading="lazy">"""}<span>{esc(r["ad"])}<small>{esc(r["p"])}</small></span></li>' for r in F["R"])
