@@ -65,7 +65,7 @@ DALGA = '<svg class="dalga" viewBox="0 0 1200 100" preserveAspectRatio="none" ar
 MERHABA = "Merhaba, Noah Reklam Ajansı ile çalışmak istiyorum."
 # başlık alanında yüzen ürünler: dosya, genişlik, sol, üst, açı, mobil genişlik, mobil sol, mobil alt
 YUZEN = {"reklam": [("paxordek", "17vw", "66%", "17%", "12deg", "30vw", "4%", "34px"), ("kutu", "8vw", "86%", "36%", "-14deg", "15vw", "42%", "30px"), ("kokteyl", "15vw", "73%", "57%", "-8deg", "31vw", "66%", "42px")],
-         "hakkimizda": [("/assets/isa.webp", "25vw", "66%", "16%", "-3deg", "42vw", "50%", "-46px"), ("e-y2k", "13vw", "56%", "60%", "10deg", "30vw", "8%", "40px")],
+         "hakkimizda": [("e-y2k", "13vw", "56%", "60%", "10deg", "30vw", "8%", "40px")],
          "blog": [("pizza", "20vw", "70%", "20%", "0deg", "36vw", "-6%", "26px"), ("tabela", "14vw", "56%", "52%", "-9deg", "30vw", "36%", "50px"), ("sutmisir", "13vw", "86%", "52%", "14deg", "28vw", "72%", "34px")],
          "isler": [("ayakkabi", "26vw", "56%", "20%", "-12deg", "48vw", "-4%", "36px"), ("kapuson", "11vw", "84%", "24%", "8deg", "15vw", "50%", "26px"), ("kase1", "17vw", "72%", "56%", "0deg", "34vw", "70%", "44px")],
          "404": [("kamyon", "34vw", "58%", "44%", "-6deg", "66vw", "20%", "46px")]}
@@ -102,12 +102,12 @@ def fit_desc(d, limit=160):
 def layout(*, title, desc, path, body, current=None, schema=(), og_type="website", og_image=None, extra_head="", renk=None, progress=False, home=False, robots="index,follow,max-image-preview:large,max-snippet:-1"):
     url = SITE + path
     title, desc = fit_title(title), fit_desc(desc)
-    og_image = og_image or f"{SITE}/assets/og.jpg?v=2"
+    og_image = og_image or f"{SITE}/assets/og.jpg?v=3"
     z, y, h, hy = renk or RENK.get(current, RENK[None])
     menu = "".join(f'<a href="{u}" style="background:{mz};color:{my}"{AC if c and c == current else ""}>{esc(t)}</a>' for u, t, c, mz, my in NAV_ITEMS)
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schema)
     css = "".join(f'<link rel="stylesheet" href="{surum("assets/" + f)}">' for f in ("noah.css", "ana.css" if home else "sayfa.css"))
-    js = "".join(f'<script src="{surum("assets/" + f)}" defer></script>' for f in (("noah.js", "matter.js", "isler.js", "ana.js") if home else ("noah.js", "sayfa.js")))
+    js = "".join(f'<script src="{surum("assets/" + f)}" defer></script>' for f in (("noah.js", "matter.js", "isler.js", "ana.js", "afis.js") if home else ("noah.js", "sayfa.js")))
     wa = f"https://wa.me/{WA}?text={quote(MERHABA)}"
     stil = "" if home else f' style="--z:{z};--y:{y};--h:{h};--hy:{hy}"'
     body = body.replace("<!--DALGA-->", DALGA)
@@ -121,7 +121,7 @@ def layout(*, title, desc, path, body, current=None, schema=(), og_type="website
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="robots" content="{robots}">
-<meta name="theme-color" content="{'#ff6fc1' if home else z}">
+<meta name="theme-color" content="{'#ff5a14' if home else z}">
 <meta property="og:type" content="{og_type}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Noah Reklam Ajansı">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{og_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="tr_TR">
@@ -166,7 +166,7 @@ def quote(s):
 ORG_REF = {"@type": "ProfessionalService", "@id": ORG_ID, "name": "Noah Reklam Ajansı", "url": SITE + "/", "telephone": "+905466328339",
            "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/noah-boat.png"}, "image": f"{SITE}/assets/og.jpg",
            "address": {"@type": "PostalAddress", "addressRegion": CITY, "addressCountry": "TR"}}
-PERSON_REF = {"@type": "Person", "@id": PERSON_ID, "name": "İsa Tosun", "url": SITE + "/hakkimizda/", "image": f"{SITE}/assets/isa.webp",
+PERSON_REF = {"@type": "Person", "@id": PERSON_ID, "name": "İsa Tosun", "url": SITE + "/hakkimizda/", "image": f"{SITE}/assets/isa-yuz.webp",
               "jobTitle": "Kurucu, Noah Reklam Ajansı · Görsel İletişim Tasarımcısı", "sameAs": [BEHANCE]}
 
 
@@ -297,7 +297,7 @@ def cover_svg(slug, title="", soz=""):
 
 KAPTAN_MD = """
 <div class="kaptan" markdown="1">
-<img src="/assets/isa.webp" alt="İsa Tosun — Noah Reklam Ajansı kurucusu" width="96" height="96" loading="lazy">
+<img src="/assets/isa-yuz.webp" alt="İsa Tosun — Noah Reklam Ajansı kurucusu" width="96" height="96" loading="lazy">
 
 ## Bu yazıyı kim yazdı? Neden bize güvenebilirsin?
 
@@ -435,7 +435,7 @@ def build_blog():
 <div class="post-meta"><span>İsa Tosun</span><time datetime="{p['date']}">{tr_date(p['date'])}</time>{guncel}<span>{p['minutes']} dakikada okunur</span></div>
 </div><!--DALGA--></header>
 <div class="wrap">{toc}<div class="prose">{p['html']}</div>
-<div class="author"><img src="/assets/isa.webp" alt="İsa Tosun" width="300" height="533" loading="lazy"><div><b><a href="/hakkimizda/" rel="author">İsa Tosun</a></b><p>Noah Reklam Ajansı'nın kurucusu, görsel iletişim tasarımcısı. Strateji, tasarım ve dijital pazarlamayı bir arada yürütür. <a href="{BEHANCE}" target="_blank" rel="noopener">Behance portfolyosu</a></p></div></div>
+<div class="author"><img src="/assets/isa-yuz.webp" alt="İsa Tosun" width="400" height="400" loading="lazy"><div><b><a href="/hakkimizda/" rel="author">İsa Tosun</a></b><p>Noah Reklam Ajansı'nın kurucusu, görsel iletişim tasarımcısı. Strateji, tasarım ve dijital pazarlamayı bir arada yürütür. <a href="{BEHANCE}" target="_blank" rel="noopener">Behance portfolyosu</a></p></div></div>
 <div class="share"><span>Paylaş</span><a href="https://wa.me/?text={quote(p['title'] + ' ' + share_url)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(share_url)}" target="_blank" rel="noopener">LinkedIn</a><a href="https://twitter.com/intent/tweet?url={quote(share_url)}&text={quote(p['title'])}" target="_blank" rel="noopener">X</a><button type="button" data-copy="{share_url}">Linki kopyala</button></div>
 </div>
 </article>
@@ -558,7 +558,9 @@ def filmler():
     r = subprocess.run(["node", "-e", src + "\nprocess.stdout.write(JSON.stringify({M,R,DUNYA,ORAN}))"], capture_output=True, text=True, timeout=20)
     if r.returncode:
         raise SystemExit("assets/isler.js okunamadı: " + r.stderr)
-    return json.loads(r.stdout)
+    F = json.loads(r.stdout)
+    F["M"] = [m for m in F["M"] if m["f"]]  # filmi olmayan marka gösterilmez
+    return F
 
 
 def build_home(posts, F):
@@ -641,11 +643,11 @@ def build_works(F):
         for f in m["f"]:
             o = F["ORAN"].get(f["i"], .5625)
             gor = f"/assets/ana/d/{f['i']}.webp"
-            ac = f'data-gorsel="{gor}"' if f.get("g") else f'data-film="{f["d"]}"'
+            ac = f'data-is="{f["i"]}"' + ("" if f.get("g") else f' data-film="{f["d"]}"')
             btn += f'<button {ac} data-ad="{esc(m["ad"])}" data-t="{esc(f["t"])}" data-o="{o}" style="--o:{o}"{" class=yt" if o > 1 else ""}><span class="r"><img src="{gor}" alt="" loading="lazy">{"" if f.get("g") else OYNAT}</span>{esc(f["t"])}</button>'
         bol += f'<section class="mk" id="{m["k"]}" style="--z:{D["z"]};--y:{D["y"]}"><div class="wrap"><h2>{esc(m["ad"])}</h2><p class="is-ne">{esc(m["is"])}</p><div class="fls">{btn}</div></div></section>'
     etiket = "".join(f'<li>{"<span class=ys>Venedik</span>" if r["k"] == "venedik" else f"""<img src="/assets/ana/c/e-{r["k"]}.webp" alt="" loading="lazy">"""}{esc(r["ad"])}</li>' for r in F["R"])
-    desc = "Noah Reklam Ajansı'nın işleri: 11 marka için reklam filmleri, 3D animasyonlar, belgesel, Reels ve banner tasarımları; Meta, TikTok ve Google reklamını yönettiği markalar."
+    desc = f"Noah Reklam Ajansı'nın işleri: {len(F['M'])} marka için reklam filmleri, 3D animasyonlar, belgesel, Reels ve banner tasarımları; Meta, TikTok ve Google reklamını yönettiği markalar."
     body = f'''<section class="bas kes"><!--UC:isler--><div class="wrap"><ol class="crumbs" aria-label="Konum"><li><a href="/">Ana sayfa</a></li><li>İşler</li></ol><h1>İşler</h1><p class="lede">Bir filme bas, burada açılsın.</p></div></section>
 {bol}
 <section class="rkm"><div class="wrap"><h2 class="h2">Reklamı bizden</h2><p class="is-ne" style="font-size:1.25rem;font-weight:600;margin-top:14px">Bu markaların Meta, TikTok ve Google reklamlarını biz yönettik.</p><ul>{etiket}</ul></div></section>
