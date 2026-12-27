@@ -31,7 +31,7 @@
     {
      "t": "Hatırlamıyorum",
      "r": "Dürüstlüğün için teşekkürler. Düzenli bir içerik planıyla bunu çözeriz.",
-     "a": "go:#biletler"
+     "a": "go:#ambar"
     },
     {
      "t": "Hesabım yok",
@@ -83,7 +83,7 @@
     {
      "t": "Her gün!",
      "r": "O zaman sana bir içerik takvimi lazım. Ayın başında her şey hazır olur.",
-     "a": "go:#biletler"
+     "a": "go:#ambar"
     },
     {
      "t": "Hayır, planım var",
@@ -199,29 +199,6 @@
     {
      "t": "Hayır",
      "r": "Peki, o zaman sandıkları açmaya devam et."
-    }
-   ]
-  }
- ],
- "biletler": [
-  {
-   "id": "b1",
-   "q": "Üç bilet var. Sana hangisini önereyim?",
-   "o": [
-    {
-     "t": "Yeni başlıyorum",
-     "r": "START biletini işaretledim. Formda seni bekliyor.",
-     "a": "pick:start"
-    },
-    {
-     "t": "Büyümek istiyorum",
-     "r": "PRO bileti! En çok tercih edilen, işaretledim.",
-     "a": "pick:pro"
-    },
-    {
-     "t": "Her şey olsun",
-     "r": "PREMIUM, üç yüz altmış derece. İşaretledim, formda.",
-     "a": "pick:premium"
     }
    ]
   }

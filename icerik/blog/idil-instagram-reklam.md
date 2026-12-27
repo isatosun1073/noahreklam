@@ -46,7 +46,7 @@ Bal, peynir, tereyağı, bulgur, mercimek gibi ürünleri olan üreticiler için
 
 ## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya ödenir; küçük bir başlangıç bütçesiyle denemek mümkün. Tasarım, reklam yönetimi ve raporlamayı kapsayan sosyal medya paketlerimizin fiyatını ise [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/), Şırnak'ın tüm ilçelerine dair stratejiyi ise [Şırnak rehberimizde](/blog/sirnak-instagram-reklam/) bulabilirsin.
+Reklam bütçesi doğrudan Meta'ya ödenir; küçük bir başlangıç bütçesiyle denemek mümkün. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin. Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/), Şırnak'ın tüm ilçelerine dair stratejiyi ise [Şırnak rehberimizde](/blog/sirnak-instagram-reklam/) bulabilirsin.
 
 ## Sıkça sorulan sorular
 

@@ -59,4 +59,4 @@ Evet; hatta işletmenin çevresindeki birkaç kilometreyle sınırlayabiliriz. H
 
 ### Aylık kaç paylaşım yapılmalı?
 
-Paketlere göre değişiyor: aylık 8 ile 16 arası tasarım ve 4 ile 12 arası Story. Önemli olan sayı değil, düzen ve kalite.
+İhtiyaca göre değişiyor: aylık 8 ile 16 arası tasarım ve 4 ile 12 arası Story. Önemli olan sayı değil, düzen ve kalite.

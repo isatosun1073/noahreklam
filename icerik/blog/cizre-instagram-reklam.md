@@ -48,9 +48,9 @@ Cizre; Hz. Nuh'un türbesi, Mem û Zîn türbesi, tarihî Cizre Ulu Camii ve Mel
 - **Dil:** Türkçe ve Kürtçe versiyonları birlikte test etmek.
 - **Kreatif:** Reels formatında, ilk saniyede ürünü ya da mekânı gösteren dikey videolar. Neden ilk saniye bu kadar önemli, [bu yazıda](/blog/ilk-uc-saniye/) anlattık.
 
-## Ajans ve fiyat
+## Ajans ve bütçe
 
-Cizre'de Instagram reklamı için iki kalem var: Meta'ya doğrudan ödediğin **reklam bütçesi** ve tasarım, yönetim, raporlama için ödediğin **ajans ücreti**. Paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.); hepsinde Meta reklam yönetimi dahil. Şırnak genelindeki stratejiye [buradan](/blog/sirnak-instagram-reklam/) göz atabilirsin.
+Cizre'de Instagram reklamı için iki kalem var: Meta'ya doğrudan ödediğin **reklam bütçesi** ve tasarım, yönetim, raporlama için ödediğin **ajans ücreti**. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin. Şırnak genelindeki stratejiye [buradan](/blog/sirnak-instagram-reklam/) göz atabilirsin.
 
 ## Sıkça sorulan sorular
 
@@ -64,4 +64,4 @@ Reels videoları ve Story reklamlarıyla Instagram'da görünürlük, ardından 
 
 ### Instagram hesabımın tasarımını da yapıyor musunuz?
 
-Evet. Sosyal medya paketlerimizde aylık post ve Story tasarımları, içerik planı ve metinler dahil. Reklam ve hesap yönetimi aynı ekipten çıktığı için görünüm de dil de tutarlı olur.
+Evet. Sosyal medya yönetiminde aylık post ve Story tasarımları, içerik planı ve metinler dahil. Reklam ve hesap yönetimi aynı ekipten çıktığı için görünüm de dil de tutarlı olur.

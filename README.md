@@ -35,3 +35,8 @@ Statik site (GitHub Pages + Cloudflare).
 - Metinler `icerik/sayfalar/yasal-*.html`, yayındaki adresleri `/yasal/...`.
 - Ajansın resmî bilgileri `icerik/kunye.json` içinde. Boş alan sitede hiç görünmez.
 - `index.html` içindeki `TRACK` alanına Analytics/Ads kimliği yazılırsa çerez paneli kendiliğinden açılır. Aynı anda `yasal-cerez-politikasi.html` ve aydınlatma metni de güncellenmeli.
+
+## Yeni iş (portfolyo) ekleme
+1. Görselleri `assets/isler/<slug>/` içine koy (kapak 4:3 ya da daha geniş, uzun kenar en çok 2000 px).
+2. `icerik/isler/_ornek.md` dosyasını `icerik/isler/<slug>.md` adıyla kopyala, doldur. `media` virgülle ayrılır; görsel ve mp4 karışık olabilir.
+3. `python3 tools/build.py`, sonra commit + push. Ana sayfa (son 6 iş), `/isler/`, işin kendi sayfası ve sitemap otomatik oluşur.

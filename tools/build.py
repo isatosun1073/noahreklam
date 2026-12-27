@@ -51,7 +51,7 @@ WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 
 NAV_ITEMS = [
     ("/#ambar", "Hizmetler", None),
     ("/reklam-yonetimi/", "Reklam Yönetimi", "reklam"),
-    ("/#biletler", "Paketler", None),
+    ("/isler/", "İşler", "isler"),
     ("/blog/", "Blog", "blog"),
     ("/hakkimizda/", "Hakkımızda", "hakkimizda"),
 ]
@@ -120,7 +120,7 @@ def layout(*, title, desc, path, body, current=None, schema=(), og_type="website
     <div class="f-grid">
       <div><p class="f-big">Rotayı<br>birlikte çizelim.</p><a class="btn red" href="https://wa.me/{WA}?text={quote('Merhaba, Noah Reklam Ajansı ile çalışmak istiyorum.')}" target="_blank" rel="noopener" data-wa>WhatsApp'tan yaz <span class="arr">→</span></a></div>
       <div><h4 class="mono">Hizmetler</h4><ul><li><a href="/reklam-yonetimi/">Reklam yönetimi</a></li><li><a href="/reklam-yonetimi/#meta">Meta reklamları</a></li><li><a href="/reklam-yonetimi/#instagram">Instagram reklamları</a></li><li><a href="/reklam-yonetimi/#tiktok">TikTok reklamları</a></li><li><a href="/reklam-yonetimi/#google">Google Ads</a></li><li><a href="/#ambar">Tüm hizmetler</a></li></ul></div>
-      <div><h4 class="mono">Ajans</h4><ul><li><a href="/hakkimizda/">Hakkımızda · İsa Tosun</a></li><li><a href="/#biletler">Sosyal medya paketleri</a></li><li><a href="/blog/">Blog</a></li><li><a href="/blog/feed.xml">RSS</a></li></ul></div>
+      <div><h4 class="mono">Ajans</h4><ul><li><a href="/hakkimizda/">Hakkımızda · İsa Tosun</a></li><li><a href="/isler/">İşler</a></li><li><a href="/blog/">Blog</a></li><li><a href="/blog/feed.xml">RSS</a></li></ul></div>
       <div><h4 class="mono">İletişim</h4><ul><li><a href="tel:+905466328339">0546 632 83 39</a></li><li><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="{BEHANCE}" target="_blank" rel="noopener me">Behance</a></li><li>Şırnak · Türkiye geneli</li></ul></div>
     </div>
     <div class="f-row mono"><span>© {dt.date.today().year} Noah Reklam Ajansı · Şırnak</span><a href="/yasal/kvkk-aydinlatma/">KVKK Aydınlatma</a><a href="/yasal/cerez-politikasi/">Çerez Politikası</a><a href="/yasal/kunye/">Künye</a><a href="/">noahreklam.com</a></div>
@@ -271,7 +271,7 @@ Ajansımız Şırnak'ta; Güneydoğu'nun pazarını, dilini ve müşterisini iç
 
 Neden içinin rahat olabileceğini kısaca anlatayım ([beni ve ajansı daha yakından tanı](/hakkimizda/)):
 
-- **Teklifin sana özel.** WhatsApp'tan yazarsın, işletmene uygun paketi ve fiyatı oradan konuşuruz.
+- **Teklifin sana özel.** WhatsApp'tan yazarsın, ne yapılacağını ve bedelini oradan konuşuruz.
 - **Paran ajansta durmaz.** Reklam hesabı senin işletmenin adına açılır, reklam bütçesi senin kartından doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Harcamanın tamamını kendi panelinden görürsün.
 - **Her ay rapor.** Ne kadar harcandı, kaç kişiye ulaşıldı, kaç mesaj ya da satış geldi; hepsi anlaşılır bir raporla önüne gelir.
 - **Muhatabın belli.** Bir çağrı merkezine değil, doğrudan bize yazarsın: [0546 632 83 39](https://wa.me/905466328339).
@@ -409,7 +409,7 @@ def build_blog():
 <section class="post-cta dark"><div class="wrap">
   <p class="eyebrow mono"><span>Seyir defterinden <b>sahaya</b></span></p>
   <h2 class="h2"><span class="serif">Okuduğun şeyi markanda deneyelim mi?</span>Rotayı birlikte çizelim.</h2>
-  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn red" href="https://wa.me/{WA}?text={quote((f"Merhaba, {p['place_den']} yazıyorum. Instagram reklamı / sosyal medya yönetimi için bilgi almak istiyorum." if p.get('place') else 'Merhaba, blogdaki “' + p['title'] + '” yazısını okudum. Markam için konuşmak istiyorum.'))}" target="_blank" rel="noopener" data-wa>WhatsApp'tan yaz <span class="arr">→</span></a><a class="btn ghost" href="/reklam-yonetimi/">Reklam yönetimi</a><a class="btn ghost" href="/#biletler">Paketler</a></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn red" href="https://wa.me/{WA}?text={quote((f"Merhaba, {p['place_den']} yazıyorum. Instagram reklamı / sosyal medya yönetimi için bilgi almak istiyorum." if p.get('place') else 'Merhaba, blogdaki “' + p['title'] + '” yazısını okudum. Markam için konuşmak istiyorum.'))}" target="_blank" rel="noopener" data-wa>WhatsApp'tan yaz <span class="arr">→</span></a><a class="btn ghost" href="/reklam-yonetimi/">Reklam yönetimi</a><a class="btn ghost" href="/isler/">İşlerimiz</a></div>
 </div></section>
 {more}'''''
         schema = [
@@ -524,7 +524,7 @@ def build_pages(posts=()):
 
 
 # ---------- ana sayfadaki son yazılar ----------
-def inject_home(posts):
+def inject_home(posts, works=()):
     idx = ROOT / "index.html"
     s = idx.read_text(encoding="utf-8")
     latest = posts[:4]
@@ -533,12 +533,13 @@ def inject_home(posts):
     s2, n = re.subn(r"/\*POSTS\*/.*?/\*/POSTS\*/", lambda _: new, s, flags=re.S)
     if n != 1:
         raise SystemExit("index.html içinde /*POSTS*/ işareti bulunamadı")
-    s2 = prerender_home(s2, posts)
+    s2 = _fill(prerender_home(s2, posts), "isler", works_block(list(works), 6))
     idx.write_text(s2, encoding="utf-8")
 
 
-def sitemap(posts, cats, pages):
+def sitemap(posts, cats, pages, works=()):
     urls = [("/", TODAY, "1.0")] + [(p["path"], p.get("updated", TODAY), "0.2" if p["path"].startswith("/yasal/") else "0.9") for p in pages] + [("/blog/", posts[0]["date"] if posts else TODAY, "0.8")]
+    urls += [("/isler/", works[0]["date"] if works else TODAY, "0.9")] + [(w["url"], w["date"], "0.8") for w in works]
     urls += [(f"/blog/kategori/{c}/", TODAY, "0.5") for c in cats]
     urls += [(p["url"], p["updated"], "0.7") for p in posts]
     body = "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for u, d, pr in urls)
@@ -566,7 +567,7 @@ def _fill(src, key, html_):
 
 
 def prerender_home(s, posts):
-    serv, packs = _js_array(s, "SERVICES"), _js_array(s, "PACKS")
+    serv = _js_array(s, "SERVICES")
     if serv:
         parts = []
         for i, x in enumerate(serv):
@@ -574,13 +575,6 @@ def prerender_home(s, posts):
             link = f'<a class="btn" href="{x["link"]}" style="margin-top:16px">Detaylı incele <span class="arr">→</span></a>' if x.get("link") else ""
             parts.append(f'<div class="cargo" data-k="{i}"><button aria-expanded="false" aria-controls="cd{i}" id="cb{i}"><span class="code">{x["c"]}</span><span class="name">{x["n"]}</span><span class="short">{x["s"]}</span><span class="plus" aria-hidden="true">+</span></button><div class="detail" id="cd{i}" role="region" aria-labelledby="cb{i}"><div><div class="din"><span></span><p>{x["d"]}</p><ul>{lis}</ul>{link}</div></div></div></div>')
         s = _fill(s, "manifest", "".join(parts))
-    if packs:
-        parts = []
-        for x in packs:
-            stamp = '<span class="stamp mono">En çok tercih edilen</span>' if x.get("pro") else ""
-            lis = "".join(f"<li><span>{t}</span></li>" for t in x["f"])
-            parts.append(f'<article class="ticket {"pro" if x.get("pro") else ""}">{stamp}<div class="t-top"><div class="t-name"><i aria-hidden="true"></i><h3>{x["n"]}<small>{x["sub"]}</small></h3></div><div class="t-gate mono">Kapı<b>{x["gate"]}</b></div></div><ul class="feat">{lis}</ul><a class="btn t-cta" href="https://wa.me/{WA}?text={quote("Merhaba, " + x["n"] + " paketi hakkında bilgi ve fiyat almak istiyorum.")}" target="_blank" rel="noopener" data-wapkg="{x["id"]}">WhatsApp\'tan fiyat al <span class="arr">→</span></a></article>')
-        s = _fill(s, "tickets", "".join(parts))
     h = "".join(f'<a class="entry" href="{p["url"]}"><div class="meta mono"><span>{esc(p["category"])}</span><span>{tr_date(p["date"])} · {p["minutes"]} dk</span></div><h3>{esc(p["title"])}</h3><p>{esc(p["excerpt"])}</p><span class="read mono">Oku <i></i> →</span></a>' for p in posts[:4])
     s = _fill(s, "log", h)
     return s
@@ -601,11 +595,10 @@ def build_llms(posts, cats, pages):
         "- Konum: Şırnak, Türkiye. Hizmet bölgesi: Güneydoğu Anadolu ve Türkiye geneli (uzaktan; WhatsApp ve görüntülü görüşme ile)",
         "- Kurucu: İsa Tosun — görsel iletişim tasarımcısı, Mehmet Akif Ersoy Üniversitesi Görsel İletişim Tasarımı mezunu. Portfolyo: " + BEHANCE,
         "- İletişim: telefon ve WhatsApp 0546 632 83 39 (+90 546 632 83 39)",
-        "- Sosyal medya paketleri (aylık, reklam bütçesi hariç): START, PRO, PREMIUM 360°. Fiyat teklifi WhatsApp'tan alınır: 0546 632 83 39",
         "- Reklam bütçesi müşterinin kendi ödeme yöntemiyle doğrudan Meta, TikTok veya Google'a ödenir; reklam hesapları müşterinin işletmesi adına açılır; her ay rapor verilir.",
         "",
-        "## Ana sayfalar",
-        f"- [Ana sayfa]({SITE}/): Hizmetler, sosyal medya paketleri, çalışma süreci, sık sorulan sorular, iletişim",
+        "## Ana sayfalar", f"- [İşler]({SITE}/isler/): Noah Reklam Ajansı'nın portfolyosu",
+        f"- [Ana sayfa]({SITE}/): Hizmetler, yapılan işler, çalışma süreci, sık sorulan sorular, iletişim",
     ]
     lines += [f"- [{pg['title']}]({SITE}{pg['path']}): {pg['description']}" for pg in pages]
     lines.append(f"- [Blog]({SITE}/blog/): Sosyal medya, reklam ve marka rehberleri; Güneydoğu'nun il ve ilçeleri için yerel Instagram reklamı rehberleri")
@@ -625,6 +618,87 @@ def build_llms(posts, cats, pages):
     write("llms-full.txt", "\n".join(full))
 
 
+# ---------- işler (portfolyo): icerik/isler/*.md + assets/isler/<slug>/ ----------
+WORK_CSS = '<link rel="stylesheet" href="/assets/isler.css?v=1">'
+
+
+def load_works():
+    out = []
+    for f in sorted((ROOT / "icerik/isler").glob("*.md")):
+        if f.name.startswith("_"):
+            continue
+        m = re.match(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", f.read_text(encoding="utf-8"), re.S)
+        if not m:
+            raise SystemExit(f"{f.name}: künye (---) eksik")
+        w = {a.strip(): b.strip() for a, b in (l.split(":", 1) for l in m.group(1).splitlines() if ":" in l)}
+        for k in ("title", "date", "category", "excerpt", "cover"):
+            if not w.get(k):
+                raise SystemExit(f"{f.name}: '{k}' alanı eksik")
+        w["slug"] = w.get("slug") or slugify(f.stem)
+        w["dir"] = f"/assets/isler/{w['slug']}/"
+        w["url"] = f"/isler/{w['slug']}/"
+        w["media"] = [x.strip() for x in w.get("media", "").split(",") if x.strip()]
+        for x in [w["cover"]] + w["media"]:
+            if not (ROOT / w["dir"].lstrip("/") / x).exists():
+                raise SystemExit(f"{f.name}: {w['dir']}{x} dosyası yok")
+        w["html"] = markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"])
+        out.append(w)
+    return sorted(out, key=lambda w: (w["date"], w["slug"]), reverse=True)
+
+
+def img_tag(w, name, alt, extra=""):
+    from PIL import Image
+    with Image.open(ROOT / w["dir"].lstrip("/") / name) as im:
+        a, b = im.size
+    return f'<img src="{w["dir"]}{name}" alt="{esc(alt)}" width="{a}" height="{b}" {extra}>'
+
+
+def work_card(w, h="h3"):
+    meta = f'<b>{esc(w["category"])}</b><span>{w["date"][:4]}</span>'
+    return f'<a class="work" href="{w["url"]}"><div class="work-cv">{img_tag(w, w["cover"], w["title"], 'loading="lazy"')}</div><div class="work-tx"><div class="work-meta mono">{meta}</div><{h}>{esc(w["title"])}</{h}><p>{esc(w["excerpt"])}</p></div></a>'
+
+
+def works_block(works, limit=None):
+    beh = f'<a class="btn" href="{BEHANCE}" target="_blank" rel="noopener me">Behance\'te gör <span class="arr">→</span></a>'
+    if not works:
+        return f'<div class="work-empty"><p>İşlerimizin portfolyosu Behance\'te.</p>{beh}</div>'
+    tum = '<a class="btn" href="/isler/">Tüm işler <span class="arr">→</span></a>' if limit else ""
+    return f'<div class="works">{"".join(work_card(w, "h3" if limit else "h2") for w in works[:limit])}</div><div class="work-btns">{tum}{beh}</div>'
+
+
+def build_works():
+    works = load_works()
+    out = ROOT / "isler"
+    if out.exists():
+        shutil.rmtree(out)
+    cta = f'<section class="cta-band dark"><div class="wrap"><p class="eyebrow mono"><span>Sıradaki <b>iş</b></span></p><h2 class="h2"><span class="serif">Seninki de burada dursun.</span>Markan için konuşalım.</h2><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn red" href="https://wa.me/{WA}?text={quote("Merhaba, işlerinizi gördüm. Markam için konuşmak istiyorum.")}" target="_blank" rel="noopener" data-wa>WhatsApp\'tan yaz <span class="arr">→</span></a></div></div></section>'
+    desc = "Noah Reklam Ajansı portfolyosu: marka kimliği, sosyal medya, reklam, video ve web sitesi işleri."
+    body = f'<section class="b-hero"><div class="wrap"><div style="display:grid;gap:20px"><ol class="crumbs mono" aria-label="Konum"><li><a href="/">Ana sayfa</a></li><li>İşler</li></ol><h1 class="h1"><span class="serif">Suya indirdiklerimiz.</span>İşler.</h1></div><p class="lede">Tasarladığımız kimlikler, videolar, kampanyalar ve siteler.</p></div></section><section class="sec"><div class="wrap">{works_block(works)}</div></section>{cta}'
+    schema = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "İşler — Noah Reklam Ajansı", "url": SITE + "/isler/", "inLanguage": "tr-TR", "description": desc, "publisher": ORG_REF, "isPartOf": {"@id": WEBSITE_ID}}, crumbs_ld([("Ana sayfa", "/"), ("İşler", "/isler/")])]
+    write("isler/index.html", layout(title="İşler | Noah Reklam Ajansı Portfolyo", desc=desc, path="/isler/", body=body, current="isler", schema=schema, extra_head=WORK_CSS))
+    for i, w in enumerate(works):
+        media = ""
+        for x in w["media"]:
+            if x.lower().endswith((".mp4", ".webm")):
+                media += f'<video src="{w["dir"]}{x}" poster="{w["dir"]}{w["cover"]}" controls playsinline preload="metadata"></video>'
+            else:
+                media += img_tag(w, x, w["title"], 'loading="lazy"')
+        info = "".join(f"<div><dt class=\"mono\">{a}</dt><dd>{esc(b)}</dd></div>" for a, b in (("Müşteri", w.get("client")), ("Yıl", w["date"][:4]), ("Yapılan iş", w.get("services") or w["category"])) if b)
+        site = f'<p><a class="btn" href="{esc(w["link"])}" target="_blank" rel="noopener">Yayında gör <span class="arr">→</span></a></p>' if w.get("link") else ""
+        nxt = works[(i + 1) % len(works)]
+        nx = f'<section class="sec"><div class="wrap"><p class="eyebrow mono"><span>Sıradaki <b>iş</b></span></p><div class="works" style="margin-top:24px">{work_card(nxt, "h2")}</div></div></section>' if nxt is not w else ""
+        cover = "" if w["media"] and w["media"][0].lower().endswith((".mp4", ".webm")) else img_tag(w, w["cover"], w["title"], 'fetchpriority="high"')
+        body = f'<article><section class="b-hero"><div class="wrap"><div style="display:grid;gap:20px"><ol class="crumbs mono" aria-label="Konum"><li><a href="/">Ana sayfa</a></li><li><a href="/isler/">İşler</a></li></ol><h1 class="h2"><span class="serif">{esc(w["category"])}</span>{esc(w["title"])}</h1></div><p class="lede">{esc(w["excerpt"])}</p></div></section><div class="wrap work-page"><dl class="work-info">{info}</dl><div class="work-media">{cover}{media}</div><div class="prose yasal">{w["html"]}{site}</div></div></article>{nx}{cta}'
+        from PIL import Image, ImageOps
+        og = ROOT / f"assets/og/is-{w['slug']}.jpg"
+        if not og.exists():
+            with Image.open(ROOT / w["dir"].lstrip("/") / w["cover"]) as im:
+                ImageOps.fit(im.convert("RGB"), (1200, 630)).save(og, quality=86)
+        schema = [{"@context": "https://schema.org", "@type": "CreativeWork", "name": w["title"], "description": w["excerpt"], "url": SITE + w["url"], "image": SITE + w["dir"] + w["cover"], "dateCreated": w["date"], "genre": w["category"], "inLanguage": "tr-TR", "creator": ORG_REF}, crumbs_ld([("Ana sayfa", "/"), ("İşler", "/isler/"), (w["title"], w["url"])])]
+        write(f"isler/{w['slug']}/index.html", layout(title=f"{w['title']} | Noah İşler", desc=w["excerpt"], path=w["url"], body=body, current="isler", schema=schema, og_image=f"{SITE}/assets/og/is-{w['slug']}.jpg", extra_head=WORK_CSS))
+    return works
+
+
 def build_404():
     body = ('<section class="b-hero"><div class="wrap"><div style="display:grid;gap:20px">'
             '<p class="eyebrow mono"><span>Hata <b>404</b></span></p>'
@@ -639,8 +713,9 @@ def build_404():
 if __name__ == "__main__":
     posts, cats = build_blog()
     pages = build_pages(posts)
-    inject_home(posts)
-    sitemap(posts, cats, pages)
+    works = build_works()
+    inject_home(posts, works)
+    sitemap(posts, cats, pages, works)
     build_llms(posts, cats, pages)
     build_404()
-    print(f"✓ {len(posts)} yazı, {len(cats)} kategori, {len(pages)} özel sayfa üretildi.")
+    print(f"✓ {len(posts)} yazı, {len(cats)} kategori, {len(pages)} özel sayfa, {len(works)} iş üretildi.")

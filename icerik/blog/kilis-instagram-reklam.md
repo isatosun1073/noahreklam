@@ -44,7 +44,7 @@ Kilis'te Türkçe ve Arapça günlük hayatta yaygın olarak konuşuluyor. Rekla
 
 ## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya ödenir; Kilis gibi küçük bir ilde düşük bütçeyle başlamak mümkün. Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya ödenir; Kilis gibi küçük bir ilde düşük bütçeyle başlamak mümkün. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin. Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 

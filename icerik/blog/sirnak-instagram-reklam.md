@@ -63,7 +63,7 @@ Ajansımızın adı **Noah**, yani Nuh. Kur'an-ı Kerim'de Hûd Suresi'nin 44. a
 İki ayrı kalem var:
 
 1. **Reklam bütçesi:** Doğrudan Meta'ya ödenir. Küçük bir ilçede birkaç bin liralık aylık bütçeyle bile çevrendeki insanların önemli bir kısmına tekrar tekrar ulaşmak mümkün. Bütçeyi hedefinden geriye hesaplıyoruz; nasıl yapıldığını [reklam bütçesi rehberimizde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
-2. **Yönetim ve tasarım ücreti:** Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Paketlerin hepsinde Meta reklam kurulumu ve yönetimi var.
+2. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin.
 
 ## Sıkça sorulan sorular
 

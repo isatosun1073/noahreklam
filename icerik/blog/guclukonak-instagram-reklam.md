@@ -38,7 +38,7 @@ Bir usta, bir nakliyeci, bir düğün organizasyonu ya da üretici ise müşteri
 
 Küçük ilçelerde reklam gösterim maliyeti genellikle büyük şehirlere göre daha düşük olur ve ulaşılacak kişi sayısı sınırlı. Bu yüzden Güçlükonak'ta çoğu işletme, büyük şehirlerdeki rakiplerine göre çok daha küçük bir reklam bütçesiyle başlayabilir. Bütçeyi hedefinden geriye nasıl hesapladığımızı [bu yazıda](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
 
-Reklam bütçesi doğrudan Meta'ya ödenir. Tasarım, içerik ve reklam yönetimini kapsayan sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.).
+Reklam bütçesi doğrudan Meta'ya ödenir. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin.
 
 Şırnak'ın tüm ilçelerine dair stratejiyi [Şırnak rehberimizde](/blog/sirnak-instagram-reklam/) bulabilirsin.
 

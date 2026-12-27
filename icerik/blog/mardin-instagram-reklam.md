@@ -57,7 +57,7 @@ Mardin'in on ilçesi birbirinden çok farklı. Her biri için ayrı bir rehber h
 
 ## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya ödenir. Sosyal medya paketlerimizin (tasarım, içerik, reklam yönetimi ve rapor) fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
+Reklam bütçesi doğrudan Meta'ya ödenir. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin. Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
 
 ## Sıkça sorulan sorular
 

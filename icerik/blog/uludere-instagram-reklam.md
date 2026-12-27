@@ -47,7 +47,7 @@ Kuaför, düğün organizasyonu, sürücü kursu, eğitim ve kurs merkezleri. Bu
 
 ## Ne kadar tutar?
 
-Reklam bütçesi doğrudan Meta'ya ödenir ve küçük ilçelerde genellikle düşük bütçeyle başlanabilir. Tasarım, içerik ve reklam yönetimi için paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Şırnak geneli için [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/), Beytüşşebap'taki benzer bal üreticileri için de [Beytüşşebap yazımıza](/blog/beytussebap-instagram-reklam/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya ödenir ve küçük ilçelerde genellikle düşük bütçeyle başlanabilir. Yönetim ve tasarım için [WhatsApp'tan yazıp](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20y%C3%B6netimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.) teklif alabilirsin. Şırnak geneli için [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/), Beytüşşebap'taki benzer bal üreticileri için de [Beytüşşebap yazımıza](/blog/beytussebap-instagram-reklam/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 
