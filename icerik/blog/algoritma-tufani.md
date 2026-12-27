@@ -25,4 +25,4 @@ Takipçi, hesabından ne zaman ve ne tür bir içerik geleceğini sezdiğinde et
 
 Tufanda yüzmeye çalışmak yerine bir gemi inşa edin: belli ölçüleri, belli bir rotası olan bir içerik düzeni. Dalgalar gelmeye devam edecek; fark, onları nereden karşıladığınızda.
 
-Bu ritmi hesabınızda kurmak isterseniz [bize yazabilirsiniz](/#kara).
+Bu ritmi hesabınızda kurmak isterseniz [bize yazabilirsiniz](/#iletisim).

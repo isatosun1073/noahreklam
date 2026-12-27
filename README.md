@@ -26,7 +26,7 @@ Statik site (GitHub Pages + Cloudflare).
 `tools/build.py` her çalıştığında otomatik üretir:
 - **Yazı başına paylaşım görseli** `assets/og/<slug>.jpg` (1200×630; başlık değişince yenilenir)
 - **llms.txt / llms-full.txt** — ChatGPT, Perplexity, Claude, Gemini gibi motorlar için ajans özeti ve tüm yazıların tam metni
-- **Ana sayfanın statik kopyası** — hizmetler, paketler ve son yazılar HTML'e basılır (JS çalıştırmayan botlar da görür). `index.html` içindeki `<!--S:...-->` işaretlerini silme.
+- **Ana sayfanın statik metni** — işler, yazılar ve sorular HTML'e basılır (JS çalıştırmayan botlar da görür).
 - **JSON-LD varlık grafiği** — Organization (`/#organization`), Person (`/hakkimizda/#isa-tosun`), WebSite, BlogPosting, FAQ, Breadcrumb
 - **404.html**, sitemap, RSS
 `robots.txt` yapay zekâ botlarına açıkça izin verir. Cloudflare'de "AI botlarını engelle" ayarı kapalı olmalı.
@@ -34,9 +34,16 @@ Statik site (GitHub Pages + Cloudflare).
 ## Yasal metinler (KVKK, çerez, künye)
 - Metinler `icerik/sayfalar/yasal-*.html`, yayındaki adresleri `/yasal/...`.
 - Ajansın resmî bilgileri `icerik/kunye.json` içinde. Boş alan sitede hiç görünmez.
-- `index.html` içindeki `TRACK` alanına Analytics/Ads kimliği yazılırsa çerez paneli kendiliğinden açılır. Aynı anda `yasal-cerez-politikasi.html` ve aydınlatma metni de güncellenmeli.
 
-## Yeni iş (portfolyo) ekleme
-1. Görselleri `assets/isler/<slug>/` içine koy (kapak 4:3 ya da daha geniş, uzun kenar en çok 2000 px).
-2. `icerik/isler/_ornek.md` dosyasını `icerik/isler/<slug>.md` adıyla kopyala, doldur. `media` virgülle ayrılır; görsel ve mp4 karışık olabilir.
-3. `python3 tools/build.py`, sonra commit + push. Ana sayfa (son 6 iş), `/isler/`, işin kendi sayfası ve sitemap otomatik oluşur.
+## Tasarım (Aralık 2026, renkli sürüm)
+- Ana sayfa `icerik/anasayfa.html`, FAQ ve ajans şeması `icerik/anasayfa-sema.json`. `index.html` elle değiştirilmez, `tools/build.py` üretir.
+- `assets/noah.css` + `noah.js` bütün sayfalarda; `ana.css` + `ana.js` ana sayfada; `sayfa.css` + `sayfa.js` alt sayfalarda.
+- Eski (gemi temalı) tasarım git'te `eski-tasarim` etiketinde durur.
+
+## Yeni iş ekleme
+`assets/isler.js` tek kaynaktır, ana sayfa ve `/isler/` buradan beslenir.
+1. Filmi Google Drive'a yükle, "bağlantıya sahip herkes görüntüleyebilir" yap. Bağlantıdaki kimliği `d` alanına yaz.
+2. Kapağı `assets/ana/d/<i>.webp` (640 px yükseklik), en/boy oranını `ORAN` listesine ekle.
+3. Yeni markaysa `M` ve `DUNYA` listelerine satır, `assets/ana/img/p-<k>.webp` ve sessiz kısa döngü `assets/ana/v/<k>.mp4` ekle.
+4. `python3 tools/build.py`, sonra commit + push.
+Drive oynatıcısı Google çerezi bırakır; film, ziyaretçi izin vermeden yüklenmez (`noah_film` kaydı). Bu davranış değişirse çerez politikası ve KVKK metni de güncellenmeli.

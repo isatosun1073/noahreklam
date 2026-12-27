@@ -1,0 +1,186 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://noahreklam.com/#website",
+   "url": "https://noahreklam.com/",
+   "name": "Noah Reklam Ajansı",
+   "inLanguage": "tr-TR",
+   "publisher": {
+    "@id": "https://noahreklam.com/#organization"
+   }
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://noahreklam.com/#organization",
+   "name": "Noah Reklam Ajansı",
+   "alternateName": [
+    "Noah",
+    "Noah Reklam"
+   ],
+   "slogan": "Doğru reklam, doğru mesaj, doğru zaman. Hepsi tek merkezde.",
+   "url": "https://noahreklam.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://noahreklam.com/assets/noah-boat.png"
+   },
+   "image": "https://noahreklam.com/assets/og.jpg",
+   "telephone": "+905466328339",
+   "description": "Şırnak merkezli reklam ajansı. Güneydoğu Anadolu ve tüm Türkiye için sosyal medya yönetimi, Meta, Instagram, TikTok ve Google reklam yönetimi, marka kimliği, web tasarım, motion design, 3D görselleştirme ve yapay zekâ destekli prodüksiyon.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Şırnak",
+    "addressCountry": "TR"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Şırnak"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Mardin"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Siirt"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Batman"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Diyarbakır"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Şanlıurfa"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Gaziantep"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Adıyaman"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Kilis"
+    },
+    {
+     "@type": "Country",
+     "name": "Türkiye"
+    }
+   ],
+   "founder": {
+    "@id": "https://noahreklam.com/hakkimizda/#isa-tosun"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+905466328339",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "tr"
+    ],
+    "areaServed": "TR"
+   },
+   "knowsAbout": [
+    "Sosyal medya yönetimi",
+    "Meta Ads",
+    "Instagram reklamı",
+    "TikTok reklamı",
+    "Google Ads",
+    "Marka kimliği",
+    "Logo tasarımı",
+    "UI/UX tasarım",
+    "Web tasarım",
+    "Motion design",
+    "3D görselleştirme",
+    "Yapay zekâ destekli prodüksiyon",
+    "Güneydoğu Anadolu yerel pazarlama"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://noahreklam.com/hakkimizda/#isa-tosun",
+   "name": "İsa Tosun",
+   "url": "https://noahreklam.com/hakkimizda/",
+   "image": "https://noahreklam.com/assets/isa.webp",
+   "jobTitle": "Kurucu · Görsel İletişim Tasarımcısı",
+   "worksFor": {
+    "@id": "https://noahreklam.com/#organization"
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Mehmet Akif Ersoy Üniversitesi"
+   },
+   "sameAs": [
+    "https://www.behance.net/isatosunn"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://noahreklam.com/#webpage",
+   "url": "https://noahreklam.com/",
+   "name": "Noah Reklam Ajansı | Şırnak Reklam ve Sosyal Medya Ajansı",
+   "description": "Şırnak merkezli Noah Reklam Ajansı: Güneydoğu ve tüm Türkiye'de sosyal medya yönetimi, Instagram, TikTok ve Google reklamı, marka kimliği. Teklif için WhatsApp'tan yaz.",
+   "inLanguage": "tr-TR",
+   "isPartOf": {
+    "@id": "https://noahreklam.com/#website"
+   },
+   "about": {
+    "@id": "https://noahreklam.com/#organization"
+   },
+   "dateModified": "2026-11-25"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://noahreklam.com/#sss",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Noah Reklam Ajansı nerede, hangi şehirlerde hizmet veriyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Noah Reklam Ajansı Şırnak merkezlidir. Güneydoğu Anadolu'nun dokuz iline (Şırnak, Mardin, Siirt, Batman, Diyarbakır, Şanlıurfa, Gaziantep, Adıyaman ve Kilis) ve ilçelerine, ayrıca uzaktan Türkiye'nin her yerine hizmet verir. Toplantılar WhatsApp ve görüntülü görüşmeyle yapılır, raporlar her ay telefona gönderilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Noah Reklam Ajansı hangi hizmetleri veriyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sosyal medya yönetimi (Instagram, Facebook, TikTok), Meta, Instagram, TikTok ve Google Ads reklam yönetimi, marka kimliği ve logo tasarımı, UI/UX ve web tasarım, motion design ve Reels, 3D görselleştirme, yapay zekâ destekli prodüksiyon ile strateji ve danışmanlık."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Reklam bütçesi kime ödeniyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reklam hesabı işletmenin kendi adına açılır ve reklam bütçesi işletmenin kendi ödeme yöntemiyle doğrudan Meta, TikTok ya da Google'a ödenir. Harcamanın tamamı işletmenin kendi panelinden görülebilir; para ajansta durmaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Noah Reklam Ajansı'nın kurucusu kim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kurucusu İsa Tosun'dur. Mehmet Akif Ersoy Üniversitesi Görsel İletişim Tasarımı mezunu bir görsel iletişim tasarımcısıdır; marka kimliği, sosyal medya reklamcılığı, UI/UX, motion design, 3D görselleştirme ve yapay zekâ destekli prodüksiyon üzerine çalışır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Noah Reklam Ajansı ile nasıl iletişime geçerim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En hızlı yol WhatsApp: 0546 632 83 39. Sitedeki formu doldurduğunda mesajın doğrudan WhatsApp'a düşer. Muhatabın bir çağrı merkezi değil, doğrudan ajansın kendisidir."
+     }
+    }
+   ]
+  }
+ ]
+}
