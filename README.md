@@ -38,7 +38,7 @@ Statik site (GitHub Pages + Cloudflare).
 ## Tasarım (Aralık 2026, renkli sürüm)
 - Ana sayfa `icerik/anasayfa.html`, FAQ ve ajans şeması `icerik/anasayfa-sema.json`. `index.html` elle değiştirilmez, `tools/build.py` üretir.
 - `assets/noah.css` + `noah.js` bütün sayfalarda; `ana.css` + `ana.js` ana sayfada; `sayfa.css` + `sayfa.js` alt sayfalarda.
-- Eski (gemi temalı) tasarım git'te `eski-tasarim` etiketinde durur.
+- Eski (gemi temalı) tasarım git geçmişinde `bb059c0` kaydında durur.
 
 ## Yeni iş ekleme
 `assets/isler.js` tek kaynaktır, ana sayfa ve `/isler/` buradan beslenir.
