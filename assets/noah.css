@@ -90,3 +90,16 @@ h1,h2,.dv{font-family:Any,Host,sans-serif;font-variation-settings:"wght" 900,"wd
 .dip li{list-style:none}.dip ul{padding:0}.dip li a{display:inline-block;padding:6px 0}.dip a:hover{text-decoration:underline;text-underline-offset:4px}
 .dip .y{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:40px}.dip .y a{padding:6px 0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+
+/* portre: basınca oynar */
+.ben{position:relative;display:block;width:var(--iw);aspect-ratio:1000/1098;flex:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.ben:focus-visible{outline-offset:-20px}
+.ben>img:not(.firla),.ben>span,.ben svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}.ben>img:not(.firla){filter:drop-shadow(0 14px 22px #0003)}.ben>span{pointer-events:none}
+.ben .firla{position:absolute;left:50%;top:46%;height:auto;filter:drop-shadow(0 8px 10px #0004);pointer-events:none}
+.gozluk{transform:translateY(-78%) rotate(-28deg);opacity:0;transition:transform .35s ease-in,opacity .2s .15s}.ben.g .gozluk{transform:none;opacity:1;transition:transform .75s cubic-bezier(.3,1.7,.5,1),opacity .1s}.gozluk .isik{animation:isik 3.4s infinite}@keyframes isik{0%,55%{transform:none}85%,100%{transform:translateX(520px)}}
+.boynuz path{fill:none;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;stroke:#7b3f16;stroke-width:44;opacity:0;transition:stroke-dashoffset .4s,opacity 0s .4s}.boynuz .i path{stroke:#c77a35;stroke-width:24}
+.ben.b .boynuz path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .8s cubic-bezier(.3,1.25,.5,1),opacity 0s}.ben.b .boynuz path:nth-child(2){transition-delay:.34s}.ben.b .boynuz path:nth-child(3){transition-delay:.44s}.ben.b .boynuz path:nth-child(4){transition-delay:.18s}
+.ben.dil>img,.ben.dil .gozluk,.ben.dil .boynuz{visibility:hidden}.dilim i{position:absolute;left:0;width:100%;background-repeat:no-repeat}
+.pop{position:absolute;inset:0;z-index:3;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;visibility:hidden;pointer-events:none}.popta .pop{visibility:visible}.pop i{position:relative;overflow:hidden;display:block}
+.pop u{position:absolute;left:50%;bottom:-24%;width:max(118%,34vh);translate:-50% 0;aspect-ratio:1000/1098;isolation:isolate;-webkit-mask:url(/assets/isa-portre.webp) center/100% 100% no-repeat;mask:url(/assets/isa-portre.webp) center/100% 100% no-repeat}.pop img{width:100%;height:100%;display:block;filter:grayscale(1) contrast(2.1) brightness(1.25);mix-blend-mode:multiply}
+.balon{background:#fff;color:#000;padding:14px 20px;border-radius:24px 24px 24px 4px;font-size:1.15rem;font-weight:700;line-height:1.25;transform:rotate(-4deg);transform-origin:0 100%;max-width:min(76vw,340px)}
+.popta .ben{visibility:hidden}.popta .ben,.popta .ben *{visibility:hidden}.popta .ben{visibility:visible}.popta .ben>*{visibility:hidden!important}

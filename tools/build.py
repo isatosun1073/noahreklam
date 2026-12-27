@@ -107,7 +107,7 @@ def layout(*, title, desc, path, body, current=None, schema=(), og_type="website
     menu = "".join(f'<a href="{u}" style="background:{mz};color:{my}"{AC if c and c == current else ""}>{esc(t)}</a>' for u, t, c, mz, my in NAV_ITEMS)
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schema)
     css = "".join(f'<link rel="stylesheet" href="{surum("assets/" + f)}">' for f in ("noah.css", "ana.css" if home else "sayfa.css"))
-    js = "".join(f'<script src="{surum("assets/" + f)}" defer></script>' for f in (("noah.js", "matter.js", "isler.js", "ana.js", "afis.js") if home else ("noah.js", "sayfa.js")))
+    js = "".join(f'<script src="{surum("assets/" + f)}" defer></script>' for f in (("noah.js", "matter.js", "isler.js", "ana.js", "afis.js", "ben.js") if home else ("noah.js", "sayfa.js") + (("ben.js",) if "data-ben" in body else ())))
     wa = f"https://wa.me/{WA}?text={quote(MERHABA)}"
     stil = "" if home else f' style="--z:{z};--y:{y};--h:{h};--hy:{hy}"'
     body = body.replace("<!--DALGA-->", DALGA)

@@ -90,6 +90,6 @@ img{max-width:100%;height:auto}
 .rkm{background:#ffe600;padding:clamp(60px,9vw,120px) 0}.rkm ul{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:34px 20px;margin-top:40px;align-items:center}@media(min-width:900px){.rkm ul{grid-template-columns:repeat(3,1fr)}}.rkm li{display:grid;gap:10px;justify-items:start;font-weight:700;line-height:1.2}.rkm img{height:clamp(84px,24vw,150px);width:auto;object-fit:contain}.rkm .ys{font-family:Any;font-variation-settings:"wght" 900,"wdth" 80;font-size:clamp(1.9rem,8vw,3.4rem);line-height:1;color:#7a2347;height:clamp(84px,24vw,150px);display:flex;align-items:center}
 
 /* hakkımızda portresi: gövde dalganın arkasından çıkar */
-.bas .ben{--iw:min(46vw,660px);position:absolute;z-index:1;bottom:calc(var(--iw)*-.22);right:0;width:var(--iw);max-width:none}
-@media(min-width:900px){.bas:has(.ben){min-height:640px}.bas:has(.ben) .wrap{margin-inline:0}}
-@media(max-width:899px){.bas .ben{right:auto;left:50%;translate:-50% 0;--iw:min(104vw,560px)}.bas:has(.ben){padding-bottom:0}.bas:has(.ben) .wrap{padding-bottom:min(90vw,480px)}}
+.bas .portre{--iw:min(46vw,660px);position:absolute;z-index:1;right:0;bottom:calc(var(--iw)*-.22);width:var(--iw)}.bas .portre .balon{position:absolute;z-index:4;left:3vw;top:-13%}.bas .dalga{pointer-events:none}.bas .portre .pop{bottom:18%}
+@media(min-width:900px){.bas:has(.portre){min-height:680px}.bas:has(.portre) .wrap{margin-inline:0;pointer-events:none}.bas:has(.portre) .wrap>*{pointer-events:auto}}
+@media(max-width:899px){.bas .portre{--iw:min(104vw,560px);right:auto;left:50%;translate:-50% 0}.bas .portre .balon{left:9%;top:-4%}.bas:has(.portre){padding-bottom:0}.bas:has(.portre) .wrap{padding-bottom:min(130vw,690px)}}

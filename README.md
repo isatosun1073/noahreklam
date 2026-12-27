@@ -43,7 +43,7 @@ Statik site (GitHub Pages + Cloudflare).
 ## Yeni iş ekleme
 `assets/isler.js` tek kaynaktır, ana sayfa ve `/isler/` buradan beslenir.
 1. Filmi Google Drive'a yükle, "bağlantıya sahip herkes görüntüleyebilir" yap. Bağlantıdaki kimliği `d` alanına yaz.
-2. Kapağı `assets/ana/d/<i>.webp` (640 px yükseklik), en/boy oranını `ORAN` listesine ekle.
+2. Kapağı `assets/ana/d/<i>.webp` (640 px yükseklik), küçük resmi `assets/ana/k/<i>.webp` (150 px), en/boy oranını `ORAN` listesine ekle.
 3. Her film için sessiz kısa önizleme `assets/ana/v/<i>.mp4` (396x704, 3-4 sn) ekle. Yeni markaysa `M` ve `DUNYA` listelerine satır aç. Film listesi boş marka sayfada görünmez (Paxito böyle bekliyor).
 4. `python3 tools/build.py`, sonra commit + push.
 Drive oynatıcısı Google çerezi bırakır; film, ziyaretçi izin vermeden yüklenmez (`noah_film` kaydı). Bu davranış değişirse çerez politikası ve KVKK metni de güncellenmeli.
