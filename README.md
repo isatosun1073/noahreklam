@@ -30,3 +30,9 @@ Statik site (GitHub Pages + Cloudflare).
 - **JSON-LD varlık grafiği** — Organization (`/#organization`), Person (`/hakkimizda/#isa-tosun`), WebSite, BlogPosting, FAQ, Breadcrumb
 - **404.html**, sitemap, RSS
 `robots.txt` yapay zekâ botlarına açıkça izin verir. Cloudflare'de "AI botlarını engelle" ayarı kapalı olmalı.
+
+## Yasal metinler (KVKK, çerez, künye)
+- Metinler `icerik/sayfalar/yasal-*.html`, yayındaki adresleri `/yasal/...`.
+- Ajansın resmî bilgileri ve KDV durumu `icerik/kunye.json` içinde. Boş alan sitede hiç görünmez. `kdv`: `dahil` ya da `haric`.
+- `index.html` içindeki `TRACK` alanına Analytics/Ads kimliği yazılırsa çerez paneli kendiliğinden açılır. Aynı anda `yasal-cerez-politikasi.html` ve aydınlatma metni de güncellenmeli.
+- Zeytin'in gönderdiği veri ya da sağlayıcı değişirse açık rıza metnini güncelle ve `assets/zeytin.js` içindeki `RIZA_V` sayısını artır.

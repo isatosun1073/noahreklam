@@ -256,3 +256,9 @@ footer{background:var(--ink);color:var(--bone);padding:72px 0 calc(28px + env(sa
 .prose .kaptan img{float:right;width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 18%;margin:0 0 12px 18px;border:0}
 .prose .kaptan h2{margin-top:0;font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem)}
 .prose .kaptan p:last-child,.prose .kaptan ul:last-child{margin-bottom:0}
+
+/* yasal metinler */
+.prose.yasal>p:first-child{font-family:inherit;font-style:normal;font-size:1em;line-height:inherit}
+.yasal h2{font-size:clamp(1.35rem,1.15rem + .8vw,1.75rem);margin:1.8em 0 .5em}
+.yasal button:disabled{opacity:.6}
+@media(max-width:700px){.f-row{justify-content:flex-start;padding-right:76px}}

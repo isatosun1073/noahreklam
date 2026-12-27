@@ -16,10 +16,10 @@ const CHIPS=["Paketler neler?","İşletmeme ne önerirsin?","İsa kimdir?","Rekl
 const L=document.createElement("button");L.className="zt-l";L.type="button";L.setAttribute("aria-label","Zeytin ile sohbet et");L.innerHTML=bird();
 const tip=document.createElement("div");tip.className="zt-tip";tip.textContent="Aklında bir soru mu var? Bana yaz 🕊";
 const P=document.createElement("section");P.className="zt-p";P.setAttribute("aria-label","Zeytin sohbet");P.setAttribute("role","dialog");
-P.innerHTML=`<div class="zt-sky"><div class="zt-fly">${bird()}</div><div class="zt-hd"><div><b>Zeytin</b><span>Noah'ın asistanı · çevrimiçi</span></div><button class="zt-x" type="button" aria-label="Kapat">✕</button></div></div>
+P.innerHTML=`<div class="zt-sky"><div class="zt-fly">${bird()}</div><div class="zt-hd"><div><b>Zeytin</b><span>Noah'ın yapay zekâ asistanı</span></div><button class="zt-x" type="button" aria-label="Kapat">✕</button></div></div>
 <div class="zt-ms" aria-live="polite"></div><div class="zt-ch"></div>
 <form class="zt-f"><input id="zt-in" maxlength="600" placeholder="Zeytin'e sor…" autocomplete="off" aria-label="Mesajın"><button type="submit" aria-label="Gönder">↑</button></form>
-<div class="zt-note">Zeytin bir yapay zekâ asistanı; önemli konularda İsa'ya danış.</div>`;
+<div class="zt-note">Zeytin bir yapay zekâ asistanı; önemli konularda İsa'ya danış. <a href="/yasal/kvkk-aydinlatma/">KVKK</a></div>`;
 document.body.append(L,tip,P);if(!document.querySelector(".snd")){L.classList.add("low");tip.classList.add("low");}
 const ld=document.getElementById("loader");if(ld&&!ld.hidden){L.hidden=true;const iv=setInterval(()=>{if(ld.hidden){L.hidden=false;clearInterval(iv);}},400);}
 const ms=P.querySelector(".zt-ms"),ch=P.querySelector(".zt-ch"),form=P.querySelector("form"),inp=P.querySelector("input"),btn=form.querySelector("button"),fly=P.querySelector(".zt-fly");
@@ -37,6 +37,20 @@ function md(t,partial){
   if(wa&&!partial)h+=`\n<a class="zt-wa" href="https://wa.me/${WA}?text=${encodeURIComponent(wa)}" target="_blank" rel="noopener">WhatsApp'tan İsa'ya gönder →</a>`;
   return h;
 }
+/* KVKK: mesajlar yurt dışına (Google Gemini, Cloudflare) gider; açık rıza verilmeden hiçbir mesaj gönderilmez.
+   Aydınlatma ile rıza ayrı bloklarda durur (Kurul'un 2026/347 sayılı ilke kararı). Metin değişirse RIZA_V'yi artır. */
+const RIZA_V=1,riza={ok(){try{return (JSON.parse(localStorage.getItem("zt_riza"))||{}).v===RIZA_V}catch(e){return riza.mem===true}},
+  ver(){riza.mem=true;try{localStorage.setItem("zt_riza",JSON.stringify({v:RIZA_V,d:new Date().toISOString()}))}catch(e){}},
+  geri(){riza.mem=false;try{localStorage.removeItem("zt_riza");sessionStorage.removeItem("zt_h")}catch(e){}}};
+let gate=null;
+function askRiza(q){
+  if(gate)gate.remove();ch.innerHTML="";
+  gate=bubble("z zt-riza",`<p><b>Bilgi</b>Ben bir yapay zekâ asistanıyım. Yanıtlarımı Google'ın Gemini modeli üretir. Ayrıntısı <a href="/yasal/kvkk-aydinlatma/" target="_blank" rel="noopener">Aydınlatma Metni</a>'nde. 18 yaşından küçüksen ya da kimlik, kart, sağlık bilgisi paylaşacaksan bana yazma.</p><p><b>Açık rıza</b>Zeytin'e yazdığım mesajların, yanıt üretilmesi için yurt dışındaki Google ve Cloudflare sunucularına aktarılmasına açık rıza veriyorum. <a href="/yasal/acik-riza/" target="_blank" rel="noopener">Metnin tamamı</a></p><div><button type="button" data-r="0">Rıza vermiyorum</button><button type="button" data-r="1">Rıza veriyorum</button></div>`);
+  gate.addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;gate.remove();gate=null;
+    if(b.dataset.r==="1"){riza.ver();send(q);}
+    else{inp.value=q;const m=bubble("z",md("Sorun değil, mesajın hiçbir yere gönderilmedi. İstersen İsa'ya doğrudan yazabilirsin.\n[[WA: "+q.replace(/[\[\]]/g,"")+"]]"));m.scrollIntoView({block:"nearest"});}});
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-zt-geri]");if(!b)return;riza.geri();H=[];if(P.classList.contains("on"))render();b.textContent="Rızan geri alındı ✓";b.disabled=true;});
 let H=ss.get("zt_h")||[],busy=false;
 const save=()=>ss.set("zt_h",H.slice(-30));
 function bubble(cls,html){const d=document.createElement("div");d.className="zt-m "+cls;d.innerHTML=html;ms.appendChild(d);ms.scrollTop=ms.scrollHeight;return d;}
@@ -49,7 +63,7 @@ function where(){
   return "Ana sayfa · "+(s?s.dataset.k:"giriş");
 }
 async function send(q){
-  q=(q||"").trim();if(!q||busy)return;busy=true;btn.disabled=true;ch.innerHTML="";
+  q=(q||"").trim();if(!q||busy)return;if(!riza.ok()){askRiza(q);return;}busy=true;btn.disabled=true;ch.innerHTML="";
   H.push({r:"u",t:q});save();bubble("u",esc(q));inp.value="";
   state("think");const th=bubble("z",'<span class="zt-dots"><i></i><i></i><i></i></span>');
   let t;const t0=Date.now();

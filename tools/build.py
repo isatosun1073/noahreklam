@@ -96,8 +96,8 @@ def layout(*, title, desc, path, body, current=None, schema=(), og_type="website
 <meta name="geo.region" content="TR-73"><meta name="geo.placename" content="Şırnak">
 <link rel="icon" href="/assets/noah-boat.png"><link rel="apple-touch-icon" href="/assets/noah-boat.png">
 <link rel="alternate" type="application/rss+xml" title="Noah Seyir Defteri" href="/blog/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="/assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css?v=1">
 <link rel="stylesheet" href="/assets/sayfa.css?v={TODAY}">
 {ld}{extra_head}
 </head>
@@ -123,7 +123,7 @@ def layout(*, title, desc, path, body, current=None, schema=(), og_type="website
       <div><h4 class="mono">Ajans</h4><ul><li><a href="/hakkimizda/">Hakkımızda · İsa Tosun</a></li><li><a href="/#biletler">Sosyal medya paketleri</a></li><li><a href="/blog/">Blog</a></li><li><a href="/blog/feed.xml">RSS</a></li></ul></div>
       <div><h4 class="mono">İletişim</h4><ul><li><a href="tel:+905466328339">0546 632 83 39</a></li><li><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="{BEHANCE}" target="_blank" rel="noopener me">Behance</a></li><li>Şırnak · Türkiye geneli</li></ul></div>
     </div>
-    <div class="f-row mono"><span>© {dt.date.today().year} Noah Reklam Ajansı · Şırnak</span><span>Kaptan: İsa Tosun</span><a href="/">noahreklam.com</a></div>
+    <div class="f-row mono"><span>© {dt.date.today().year} Noah Reklam Ajansı · Şırnak</span><a href="/yasal/kvkk-aydinlatma/">KVKK Aydınlatma</a><a href="/yasal/cerez-politikasi/">Çerez Politikası</a><a href="/yasal/kunye/">Künye</a><a href="/">noahreklam.com</a></div>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/{WA}?text={quote('Merhaba, Noah Reklam Ajansı ile çalışmak istiyorum.')}" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz" data-wa>{WA_ICON}</a>
@@ -487,6 +487,33 @@ def faq_ld(body):
     return [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qa]}]
 
 
+# ---------- yasal künye: icerik/kunye.json doldurulunca ilgili sayfalara kendiliğinden yazılır, boş alan hiç gösterilmez ----------
+KUNYE = json.loads((ROOT / "icerik/kunye.json").read_text(encoding="utf-8"))
+TEL = "0546 632 83 39"
+
+
+def kunye_html():
+    k = {a: str(b).strip() for a, b in KUNYE.items()}
+    rows = [("Unvan", k["unvan"]), ("İşletme adı", k["isletme_adi"]), ("Adres", k["adres"] or k["il"]), ("Telefon ve WhatsApp", TEL), ("E-posta", k["eposta"]), ("KEP", k["kep"]),
+            ("Vergi dairesi", k["vergi_dairesi"]), ("Vergi numarası", k["vergi_no"]), ("MERSİS numarası", k["mersis"]), ("Meslek odası", k["oda"])]
+    return "<ul>" + "".join(f"<li><strong>{a}:</strong> {esc(b)}</li>" for a, b in rows if b) + "</ul>"
+
+
+def basvuru_html():
+    a, e, kep = (str(KUNYE[x]).strip() for x in ("adres", "eposta", "kep"))
+    yol = [f"yazılı ve imzalı olarak <strong>{esc(a)}</strong> adresine"] if a else []
+    yol += [f"kayıtlı elektronik posta ile <strong>{esc(kep)}</strong> adresine"] if kep else []
+    yol += [f"daha önce bize bildirdiğiniz e-posta adresinizden <strong>{esc(e)}</strong> adresine"] if e else []
+    if yol:
+        return "<p>Başvurunuzu " + ", ".join(yol) + " gönderebilirsiniz.</p>"
+    return f"<p>Başvurunuzu yazılı olarak veya Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'de sayılan diğer yollarla yapabilirsiniz. Başvuruyu göndereceğiniz adresi öğrenmek için {TEL} numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>"
+
+
+def fiyat_notu():
+    kdv = {"dahil": " KDV dahildir.", "haric": " Fiyatlara KDV eklenir."}.get(str(KUNYE["kdv"]).strip().lower(), "")
+    return "Fiyatlar aylıktır." + kdv + " Reklam bütçesi dahil değildir."
+
+
 def build_pages(posts=()):
     pages = []
     for f in sorted((ROOT / "icerik/sayfalar").glob("*.html")):
@@ -496,7 +523,7 @@ def build_pages(posts=()):
         path = meta["path"]
         rel = [p for p in posts if p["cat_slug"] in meta.get("related", [])][:3]
         rel_html = ('<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><div style="display:grid;gap:20px"><p class="eyebrow mono"><span>Seyir <b>defterinden</b></span></p><h2 class="h2"><span class="serif">Okumadan geçme.</span>Reklam üzerine yazılar</h2></div><a class="btn ghost" href="/blog/" style="justify-self:start">Tüm yazılar <span class="arr">→</span></a></div><div class="related-posts">' + "".join(card(p, h="h3") for p in rel) + '</div></div></section>') if rel else ""
-        body = body.replace("<!--RELATED-->", rel_html)
+        body = body.replace("<!--RELATED-->", rel_html).replace("<!--KUNYE-->", kunye_html()).replace("<!--BASVURU-->", basvuru_html()).replace("<!--FIYAT-->", fiyat_notu())
         meta["schema"] = meta.get("schema", []) + faq_ld(body) + ([crumbs_ld(meta["breadcrumbs"])] if meta.get("breadcrumbs") else [])
         write(path.lstrip("/") + "index.html", layout(title=meta["title"], desc=meta["description"], path=path, body=body, current=meta.get("current"), schema=meta.get("schema", []), body_class=meta.get("body_class", "")))
         pages.append(meta)
@@ -513,12 +540,12 @@ def inject_home(posts):
     s2, n = re.subn(r"/\*POSTS\*/.*?/\*/POSTS\*/", lambda _: new, s, flags=re.S)
     if n != 1:
         raise SystemExit("index.html içinde /*POSTS*/ işareti bulunamadı")
-    s2 = prerender_home(s2, posts)
+    s2 = _fill(prerender_home(s2, posts), "fiyat", fiyat_notu())
     idx.write_text(s2, encoding="utf-8")
 
 
 def sitemap(posts, cats, pages):
-    urls = [("/", TODAY, "1.0")] + [(p["path"], p.get("updated", TODAY), "0.9") for p in pages] + [("/blog/", posts[0]["date"] if posts else TODAY, "0.8")]
+    urls = [("/", TODAY, "1.0")] + [(p["path"], p.get("updated", TODAY), "0.2" if p["path"].startswith("/yasal/") else "0.9") for p in pages] + [("/blog/", posts[0]["date"] if posts else TODAY, "0.8")]
     urls += [(f"/blog/kategori/{c}/", TODAY, "0.5") for c in cats]
     urls += [(p["url"], p["updated"], "0.7") for p in posts]
     body = "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for u, d, pr in urls)

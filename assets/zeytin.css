@@ -58,3 +58,10 @@ body.zt-open .zt-l,body.zt-open .zt-tip{opacity:0;pointer-events:none}
 @keyframes ztSway{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
 @keyframes ztHop{0%{transform:none}40%{transform:translateY(-10px) rotate(-4deg)}100%{transform:none}}
 @media (prefers-reduced-motion:reduce){.zt-b *,.zt-fly,.zt-p,.zt-m{animation:none!important;transition:none!important}}
+.zt-note a{color:#a59d92}
+.zt-riza{max-width:100%;white-space:normal;font-size:14px;line-height:1.45}
+.zt-riza p{margin:0 0 12px}.zt-riza p b{display:block;margin-bottom:2px}
+.zt-riza p+p{border-top:1px solid #2b2e33;padding-top:12px}
+.zt-riza div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.zt-riza button{font:600 13.5px system-ui,sans-serif;min-height:44px;border-radius:12px;padding:8px;border:1px solid #5a5e66;background:transparent;color:#ede8df;cursor:pointer}
+.zt-riza button:hover{border-color:#e23b2b}
