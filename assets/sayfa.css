@@ -93,3 +93,4 @@ img{max-width:100%;height:auto}
 .bas .portre{--iw:min(46vw,660px);position:absolute;z-index:1;right:0;bottom:calc(var(--iw)*-.22);width:var(--iw)}.bas .portre .balon{position:absolute;z-index:4;left:3vw;top:-13%}.bas .dalga{pointer-events:none}.bas .portre .pop{bottom:18%}
 @media(min-width:900px){.bas:has(.portre){min-height:680px}.bas:has(.portre) .wrap{margin-inline:0;pointer-events:none}.bas:has(.portre) .wrap>*{pointer-events:auto}}
 @media(max-width:899px){.bas .portre{--iw:min(104vw,560px);right:auto;left:50%;translate:-50% 0}.bas .portre .balon{left:9%;top:-4%}.bas:has(.portre){padding-bottom:0}.bas:has(.portre) .wrap{padding-bottom:min(130vw,690px)}}
+.rkm small{display:block;font-size:.92rem;font-weight:500;margin-top:3px}.rkm img{max-width:100%}@media(min-width:900px){.rkm ul{grid-template-columns:repeat(4,1fr)}}

@@ -609,7 +609,7 @@ def build_llms(posts, cats, pages, F):
         "## Ana sayfalar", f"- [İşler]({SITE}/isler/): Noah Reklam Ajansı'nın portfolyosu",
         f"- [Ana sayfa]({SITE}/): Hizmetler, yapılan işler, sık sorulan sorular, iletişim",
         "", "## Yapılan işler",
-    ] + [f"- {m['ad']}: {m['is']}" for m in F["M"]] + ["- Meta, TikTok ve Google reklamı yönetilen markalar: " + ", ".join(r["ad"] for r in F["R"]), "", "## Sayfalar"]
+    ] + [f"- {m['ad']}: {m['is']}" for m in F["M"]] + ["- Reklamı yönetilen markalar: " + ", ".join(f"{r['ad']} ({r['p']})" for r in F["R"]), "", "## Sayfalar"]
     lines += [f"- [{pg['title']}]({SITE}{pg['path']}): {pg['description']}" for pg in pages]
     lines.append(f"- [Blog]({SITE}/blog/): Sosyal medya, reklam ve marka rehberleri; Güneydoğu'nun il ve ilçeleri için yerel Instagram reklamı rehberleri")
     for cat, ps in by_cat.items():
@@ -646,11 +646,11 @@ def build_works(F):
             ac = f'data-is="{f["i"]}"' + ("" if f.get("g") else f' data-film="{f["d"]}"')
             btn += f'<button {ac} data-ad="{esc(m["ad"])}" data-t="{esc(f["t"])}" data-o="{o}" style="--o:{o}"{" class=yt" if o > 1 else ""}><span class="r"><img src="{gor}" alt="" loading="lazy">{"" if f.get("g") else OYNAT}</span>{esc(f["t"])}</button>'
         bol += f'<section class="mk" id="{m["k"]}" style="--z:{D["z"]};--y:{D["y"]}"><div class="wrap"><h2>{esc(m["ad"])}</h2><p class="is-ne">{esc(m["is"])}</p><div class="fls">{btn}</div></div></section>'
-    etiket = "".join(f'<li>{"<span class=ys>Venedik</span>" if r["k"] == "venedik" else f"""<img src="/assets/ana/c/e-{r["k"]}.webp" alt="" loading="lazy">"""}{esc(r["ad"])}</li>' for r in F["R"])
-    desc = f"Noah Reklam Ajansı'nın işleri: {len(F['M'])} marka için reklam filmleri, 3D animasyonlar, belgesel, Reels ve banner tasarımları; Meta, TikTok ve Google reklamını yönettiği markalar."
+    etiket = "".join(f'<li>{f"""<img src="/assets/ana/c/e-{r["k"]}.webp" alt="" loading="lazy">"""}<span>{esc(r["ad"])}<small>{esc(r["p"])}</small></span></li>' for r in F["R"])
+    desc = f"Noah Reklam Ajansı'nın işleri: {len(F['M'])} marka için reklam filmleri, 3D animasyonlar, belgesel, Reels ve banner tasarımları; Meta, TikTok ve Google reklamlarını yönettiği markalar."
     body = f'''<section class="bas kes"><!--UC:isler--><div class="wrap"><ol class="crumbs" aria-label="Konum"><li><a href="/">Ana sayfa</a></li><li>İşler</li></ol><h1>İşler</h1><p class="lede">Bir filme bas, burada açılsın.</p></div></section>
 {bol}
-<section class="rkm"><div class="wrap"><h2 class="h2">Reklamı bizden</h2><p class="is-ne" style="font-size:1.25rem;font-weight:600;margin-top:14px">Bu markaların Meta, TikTok ve Google reklamlarını biz yönettik.</p><ul>{etiket}</ul></div></section>
+<section class="rkm"><div class="wrap"><h2 class="h2">Reklamı bizden</h2><p class="is-ne" style="font-size:1.25rem;font-weight:600;margin-top:14px">Bu markaların Meta ve TikTok reklamlarını biz yönettik, çoğunda Google'ı da.</p><ul>{etiket}</ul></div></section>
 <section class="cta-band"><div class="wrap"><h2 class="h2">Seninki de burada dursun</h2><div class="acts"><a class="btn" href="https://wa.me/{WA}?text={quote("Merhaba, işlerinizi gördüm. Markam için konuşmak istiyorum.")}" target="_blank" rel="noopener">WhatsApp'tan yaz</a><a class="btn ghost" href="{BEHANCE}" target="_blank" rel="noopener me">Behance</a></div></div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "İşler, Noah Reklam Ajansı", "url": SITE + "/isler/", "inLanguage": "tr-TR", "description": desc, "publisher": ORG_REF, "isPartOf": {"@id": WEBSITE_ID},
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i, "item": {"@type": "CreativeWork", "name": m["ad"] + ": " + m["is"], "url": f'{SITE}/isler/#{m["k"]}', "creator": ORG_REF}} for i, m in enumerate(F["M"], 1)]}},
