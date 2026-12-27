@@ -35,4 +35,3 @@ Statik site (GitHub Pages + Cloudflare).
 - Metinler `icerik/sayfalar/yasal-*.html`, yayındaki adresleri `/yasal/...`.
 - Ajansın resmî bilgileri `icerik/kunye.json` içinde. Boş alan sitede hiç görünmez.
 - `index.html` içindeki `TRACK` alanına Analytics/Ads kimliği yazılırsa çerez paneli kendiliğinden açılır. Aynı anda `yasal-cerez-politikasi.html` ve aydınlatma metni de güncellenmeli.
-- Zeytin'in gönderdiği veri ya da sağlayıcı değişirse açık rıza metnini güncelle ve `assets/zeytin.js` içindeki `RIZA_V` sayısını artır.
