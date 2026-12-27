@@ -9,7 +9,7 @@ place_de: Şırnak'ta
 place_den: Şırnak'tan
 province: Şırnak
 excerpt: Şırnak'ta Instagram reklamı vermek isteyen işletmeler için rehber: kime, nasıl, ne kadar bütçeyle? Merkez ve ilçeler için yerel reklam stratejisi.
-description: Şırnak Instagram reklamı, sosyal medya yönetimi ve reklam ajansı arayan işletmeler için rehber. Meta, TikTok ve Google reklamları, fiyatlar ve ilçelere göre strateji.
+description: Şırnak Instagram reklamı, sosyal medya yönetimi ve reklam ajansı arayan işletmeler için rehber. Meta, TikTok ve Google reklamları, bütçe ve ilçelere göre strateji.
 keywords: şırnak instagram reklam, şırnak reklam ajansı, şırnak sosyal medya yönetimi, şırnak facebook reklamı, şırnak tiktok reklam
 ---
 Şırnak'ta bir işletmen var ve Instagram'da daha çok kişiye ulaşmak istiyorsun. Peki reklamı kime, nasıl ve hangi bütçeyle göstermelisin?
@@ -63,7 +63,7 @@ Ajansımızın adı **Noah**, yani Nuh. Kur'an-ı Kerim'de Hûd Suresi'nin 44. a
 İki ayrı kalem var:
 
 1. **Reklam bütçesi:** Doğrudan Meta'ya ödenir. Küçük bir ilçede birkaç bin liralık aylık bütçeyle bile çevrendeki insanların önemli bir kısmına tekrar tekrar ulaşmak mümkün. Bütçeyi hedefinden geriye hesaplıyoruz; nasıl yapıldığını [reklam bütçesi rehberimizde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
-2. **Yönetim ve tasarım ücreti:** Sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor. Paketlerin hepsinde Meta reklam kurulumu ve yönetimi var.
+2. **Yönetim ve tasarım ücreti:** Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Paketlerin hepsinde Meta reklam kurulumu ve yönetimi var.
 
 ## Sıkça sorulan sorular
 

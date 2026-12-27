@@ -46,9 +46,9 @@ Organize sanayi bölgeleri, tekstil, makine, gıda ve halı sektörleri. Bu firm
 - [İslahiye](/blog/islahiye-instagram-reklam/), [Nurdağı](/blog/nurdagi-instagram-reklam/) — yeniden ayağa kalkan ilçeler
 - [Oğuzeli](/blog/oguzeli-instagram-reklam/), [Araban](/blog/araban-instagram-reklam/), [Yavuzeli](/blog/yavuzeli-instagram-reklam/), [Karkamış](/blog/karkamis-instagram-reklam/)
 
-## Fiyatlar
+## Bütçe ve teklif
 
-Gaziantep merkezde rekabet nedeniyle reklam bütçesi bölgenin küçük ilçelerine göre daha yüksek tutulmalı. Reklam bütçesi doğrudan platformlara ödenir. Sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor. Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
+Gaziantep merkezde rekabet nedeniyle reklam bütçesi bölgenin küçük ilçelerine göre daha yüksek tutulmalı. Reklam bütçesi doğrudan platformlara ödenir. Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 
@@ -62,4 +62,4 @@ Firmanın müşterisi kim olduğuna bağlı. B2B firmalar için genellikle Googl
 
 ### Gaziantep'teki ajanslar yerine neden sizinle çalışayım?
 
-Önemli olan ajansın konumu değil, işi nasıl yaptığı. Fiyatlarımız açık, reklam hesabın senin adına açılıyor ve her ay rapor alıyorsun.
+Önemli olan ajansın konumu değil, işi nasıl yaptığı. Doğrudan benimle konuşuyorsun, reklam hesabın senin adına açılıyor ve her ay rapor alıyorsun.

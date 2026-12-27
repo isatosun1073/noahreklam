@@ -55,9 +55,9 @@ Mardin'in on ilçesi birbirinden çok farklı. Her biri için ayrı bir rehber h
 - **Dikey video şart.** Reels ve TikTok, Mardin'in en güçlü vitrinidir. Gün batımı teraslarından çekilen 10 saniyelik bir video, onlarca fotoğraftan fazlasını anlatır.
 - **Dil.** Yerel kitlede Türkçe, Kürtçe ve Arapça iç içe. Yabancı turist için İngilizce. Reklamı hedefe göre doğru dilde hazırlamak gerekir.
 
-## Fiyatlar
+## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya ödenir. Sosyal medya paketlerimiz (tasarım, içerik, reklam yönetimi ve rapor) aylık 15.000 TL'den başlıyor. Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
+Reklam bütçesi doğrudan Meta'ya ödenir. Sosyal medya paketlerimizin (tasarım, içerik, reklam yönetimi ve rapor) fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçenin nasıl hesaplandığını [bu rehberde](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
 
 ## Sıkça sorulan sorular
 

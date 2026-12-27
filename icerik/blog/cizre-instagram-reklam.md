@@ -50,7 +50,7 @@ Cizre; Hz. Nuh'un türbesi, Mem û Zîn türbesi, tarihî Cizre Ulu Camii ve Mel
 
 ## Ajans ve fiyat
 
-Cizre'de Instagram reklamı için iki kalem var: Meta'ya doğrudan ödediğin **reklam bütçesi** ve tasarım, yönetim, raporlama için ödediğin **ajans ücreti**. Paketlerimiz aylık 15.000 TL'den başlıyor; hepsinde Meta reklam yönetimi dahil. Şırnak genelindeki stratejiye [buradan](/blog/sirnak-instagram-reklam/) göz atabilirsin.
+Cizre'de Instagram reklamı için iki kalem var: Meta'ya doğrudan ödediğin **reklam bütçesi** ve tasarım, yönetim, raporlama için ödediğin **ajans ücreti**. Paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.); hepsinde Meta reklam yönetimi dahil. Şırnak genelindeki stratejiye [buradan](/blog/sirnak-instagram-reklam/) göz atabilirsin.
 
 ## Sıkça sorulan sorular
 

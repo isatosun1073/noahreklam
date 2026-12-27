@@ -8,7 +8,7 @@ place: Silopi
 place_de: Silopi'de
 place_den: Silopi'den
 province: Şırnak
-excerpt: Silopi'de Instagram reklamı vermek isteyen işletmeler için: lojistik, nakliye, akaryakıt, mağazalar ve klinikler için yerel reklam stratejisi ve fiyatlar.
+excerpt: Silopi'de Instagram reklamı vermek isteyen işletmeler için: lojistik, nakliye, akaryakıt, mağazalar ve klinikler için yerel reklam stratejisi.
 description: Silopi Instagram reklamı, Silopi reklam ajansı ve sosyal medya yönetimi arayan işletmeler için rehber. Lojistik, ticaret ve yerel esnaf için Meta, TikTok ve Google reklamı.
 keywords: silopi instagram reklam, silopi reklam ajansı, silopi sosyal medya yönetimi, silopi facebook reklamı, silopi tiktok reklam
 ---
@@ -56,7 +56,7 @@ Hangi platformun sana uygun olduğunu [bu karşılaştırmada](/blog/meta-tiktok
 
 Küçük bir ilçede reklam görüntülenmesinin maliyeti büyük şehirlere göre genellikle daha düşük olur. Bu yüzden aylık birkaç bin liralık bir reklam bütçesiyle bile çevrendeki insanların önemli bir kısmına düzenli olarak ulaşmak mümkün. Bütçeni hedefine göre birlikte hesaplıyoruz; mantığını [reklam bütçesi rehberimizde](/blog/reklam-butcesi-nasil-belirlenir/) bulabilirsin.
 
-Yönetim, tasarım ve raporlama için sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor. Şırnak genelindeki stratejiyi merak ediyorsan [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/) de bakabilirsin.
+Yönetim, tasarım ve raporlama için sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Şırnak genelindeki stratejiyi merak ediyorsan [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/) de bakabilirsin.
 
 ## Sıkça sorulan sorular
 

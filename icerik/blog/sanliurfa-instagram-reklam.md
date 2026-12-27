@@ -45,9 +45,9 @@ Haliliye, Eyyübiye ve Karaköprü'deki kafeler, klinikler, kurslar, mağazalar.
 
 Şanlıurfa'da Türkçe, Kürtçe ve Arapça günlük hayatta bir arada. Yerel kitleye yönelik reklamlarda farklı dil versiyonlarını test etmek, sonuçları belirgin şekilde iyileştirebilir.
 
-## Fiyatlar
+## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor. Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 

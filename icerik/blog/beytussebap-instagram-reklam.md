@@ -47,7 +47,7 @@ Bal satışının en büyük sorunu güven. Instagram'da gerçek üretimi göste
 
 ## Fiyat
 
-Reklam bütçesi doğrudan Meta'ya ödenir; satışlar geldikçe bütçe kademeli olarak artırılabilir. Tasarım, içerik ve reklam yönetimini kapsayan paketlerimiz aylık 15.000 TL'den başlıyor. Şırnak'ın diğer ilçeleri için hazırladığımız rehberlere [Şırnak sayfamızdan](/blog/sirnak-instagram-reklam/) ulaşabilirsin.
+Reklam bütçesi doğrudan Meta'ya ödenir; satışlar geldikçe bütçe kademeli olarak artırılabilir. Tasarım, içerik ve reklam yönetimini kapsayan paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Şırnak'ın diğer ilçeleri için hazırladığımız rehberlere [Şırnak sayfamızdan](/blog/sirnak-instagram-reklam/) ulaşabilirsin.
 
 ## Sıkça sorulan sorular
 

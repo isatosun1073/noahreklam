@@ -50,9 +50,9 @@ Her ilçe için ayrı rehber hazırladık:
 
 Kafe ve restoranlar, güzellik merkezleri ve kuaförler, diş klinikleri, kurslar ve dershaneler, giyim ve ayakkabı mağazaları, düğün sektörü, emlak ve oto galeriler. Bu sektörlerin hepsinde Instagram, müşterinin işletmeye gelmeden önce baktığı ilk yer.
 
-## Fiyatlar
+## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya ya da TikTok'a ödenir; Batman merkezde rekabet nedeniyle küçük ilçelere göre daha yüksek bir bütçe gerekebilir. Sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor. Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya ya da TikTok'a ödenir; Batman merkezde rekabet nedeniyle küçük ilçelere göre daha yüksek bir bütçe gerekebilir. Sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 

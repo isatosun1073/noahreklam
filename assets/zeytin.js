@@ -51,7 +51,9 @@ function askRiza(q){
     else{inp.value=q;const m=bubble("z",md("Sorun değil, mesajın hiçbir yere gönderilmedi. İstersen İsa'ya doğrudan yazabilirsin.\n[[WA: "+q.replace(/[\[\]]/g,"")+"]]"));m.scrollIntoView({block:"nearest"});}});
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zt-geri]");if(!b)return;riza.geri();H=[];if(P.classList.contains("on"))render();b.textContent="Rızan geri alındı ✓";b.disabled=true;});
-let H=ss.get("zt_h")||[],busy=false;
+/* Fiyatlar siteden kaldırıldı; asistanın sunucudaki talimatı güncellenene kadar eski paket fiyatı içeren yanıt gösterilmez. */
+const noPrice=t=>t&&/(^|\D)(15|27|39)([.,\s]?000|\s?bin)(?!\d)/i.test(t)?"Üç paketimiz var: START, PRO ve PREMIUM 360°. Hangisi işletmene uygunsa fiyatını İsa WhatsApp'tan iletir 🕊\n[[WA: Merhaba, paketler hakkında bilgi ve fiyat almak istiyorum.]]":t;
+let H=(ss.get("zt_h")||[]).map(m=>m.r==="z"?{...m,t:noPrice(m.t)}:m),busy=false;
 const save=()=>ss.set("zt_h",H.slice(-30));
 function bubble(cls,html){const d=document.createElement("div");d.className="zt-m "+cls;d.innerHTML=html;ms.appendChild(d);ms.scrollTop=ms.scrollHeight;return d;}
 function render(){ms.innerHTML="";bubble("z",esc(HELLO));H.forEach(m=>bubble(m.r,m.r==="u"?esc(m.t):md(m.t)));ch.innerHTML=H.length?"":CHIPS.map(c=>`<button type="button">${esc(c)}</button>`).join("");}
@@ -67,7 +69,7 @@ async function send(q){
   H.push({r:"u",t:q});save();bubble("u",esc(q));inp.value="";
   state("think");const th=bubble("z",'<span class="zt-dots"><i></i><i></i><i></i></span>');
   let t;const t0=Date.now();
-  try{const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({h:H.slice(-14),p:where()})});t=(await r.json()).t;}catch(e){}
+  try{const r=await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({h:H.slice(-14),p:where().slice(0,24)+" · KURAL: fiyat yazma, WhatsApp'a yönlendir"})});t=noPrice((await r.json()).t);}catch(e){}
   if(!t)t="Telsizde parazit var 🌊 Bir daha dener misin? Acelen varsa İsa'ya yaz: 0546 632 83 39.";
   const left=700-(Date.now()-t0);if(left>0)await wait(left);
   th.remove();const m=bubble("z","");state("talk");

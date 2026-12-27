@@ -51,9 +51,9 @@ Diyarbakır'ın merkez ilçelerinde aynı kitleye aynı gün onlarca işletme re
 
 Diyarbakır'da Türkçe ve Kürtçe günlük hayatta iç içe. Kürtçe reklam metinleri, bazı sektörlerde ve kitlelerde etkileşimi belirgin şekilde artırabiliyor. Tahminle değil, iki versiyonu test ederek karar veriyoruz.
 
-## Fiyatlar
+## Bütçe ve teklif
 
-Reklam bütçesi doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Merkez ilçelerde rekabet nedeniyle bütçe küçük ilçelere göre daha yüksek tutulmalı. Sosyal medya paketlerimiz (tasarım, içerik, reklam yönetimi, rapor) aylık 15.000 TL'den başlıyor. Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Merkez ilçelerde rekabet nedeniyle bütçe küçük ilçelere göre daha yüksek tutulmalı. Sosyal medya paketlerimizin (tasarım, içerik, reklam yönetimi, rapor) fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Bütçe hesabı için [bu rehbere](/blog/reklam-butcesi-nasil-belirlenir/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 

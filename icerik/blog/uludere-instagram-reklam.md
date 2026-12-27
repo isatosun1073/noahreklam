@@ -47,7 +47,7 @@ Kuaför, düğün organizasyonu, sürücü kursu, eğitim ve kurs merkezleri. Bu
 
 ## Ne kadar tutar?
 
-Reklam bütçesi doğrudan Meta'ya ödenir ve küçük ilçelerde genellikle düşük bütçeyle başlanabilir. Tasarım, içerik ve reklam yönetimi için paketlerimiz aylık 15.000 TL'den başlıyor. Şırnak geneli için [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/), Beytüşşebap'taki benzer bal üreticileri için de [Beytüşşebap yazımıza](/blog/beytussebap-instagram-reklam/) bakabilirsin.
+Reklam bütçesi doğrudan Meta'ya ödenir ve küçük ilçelerde genellikle düşük bütçeyle başlanabilir. Tasarım, içerik ve reklam yönetimi için paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.). Şırnak geneli için [Şırnak Instagram reklamı rehberimize](/blog/sirnak-instagram-reklam/), Beytüşşebap'taki benzer bal üreticileri için de [Beytüşşebap yazımıza](/blog/beytussebap-instagram-reklam/) bakabilirsin.
 
 ## Sıkça sorulan sorular
 

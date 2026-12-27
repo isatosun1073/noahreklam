@@ -9,7 +9,7 @@ place_de: Güçlükonak'ta
 place_den: Güçlükonak'tan
 province: Şırnak
 excerpt: Güçlükonak ve Fındık'ta Instagram reklamı: küçük ilçede çevre ilçelerle birlikte hedefleme, düşük bütçeyle başlama ve WhatsApp'tan müşteri toplama rehberi.
-description: Güçlükonak Instagram reklamı ve sosyal medya yönetimi rehberi. Fındık beldesi ve çevre ilçelerle birlikte hedefleme, küçük bütçeli Meta reklamları ve fiyatlar.
+description: Güçlükonak Instagram reklamı ve sosyal medya yönetimi rehberi. Fındık beldesi ve çevre ilçelerle birlikte hedefleme, küçük bütçeli Meta reklamları.
 keywords: güçlükonak instagram reklam, güçlükonak reklam, fındık beldesi, şırnak güçlükonak sosyal medya, güçlükonak facebook reklam
 ---
 Güçlükonak'ta bir işletme için reklam bütçesi ne kadar olmalı? Belki de düşündüğünden çok daha az.
@@ -38,7 +38,7 @@ Bir usta, bir nakliyeci, bir düğün organizasyonu ya da üretici ise müşteri
 
 Küçük ilçelerde reklam gösterim maliyeti genellikle büyük şehirlere göre daha düşük olur ve ulaşılacak kişi sayısı sınırlı. Bu yüzden Güçlükonak'ta çoğu işletme, büyük şehirlerdeki rakiplerine göre çok daha küçük bir reklam bütçesiyle başlayabilir. Bütçeyi hedefinden geriye nasıl hesapladığımızı [bu yazıda](/blog/reklam-butcesi-nasil-belirlenir/) anlattık.
 
-Reklam bütçesi doğrudan Meta'ya ödenir. Tasarım, içerik ve reklam yönetimini kapsayan sosyal medya paketlerimiz aylık 15.000 TL'den başlıyor.
+Reklam bütçesi doğrudan Meta'ya ödenir. Tasarım, içerik ve reklam yönetimini kapsayan sosyal medya paketlerimizin fiyatını [WhatsApp'tan öğrenebilirsin](https://wa.me/905466328339?text=Merhaba%2C%20sosyal%20medya%20paketleri%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20almak%20istiyorum.).
 
 Şırnak'ın tüm ilçelerine dair stratejiyi [Şırnak rehberimizde](/blog/sirnak-instagram-reklam/) bulabilirsin.
 

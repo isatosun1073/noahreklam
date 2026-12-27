@@ -273,7 +273,7 @@ Ajansımız Şırnak'ta; Güneydoğu'nun pazarını, dilini ve müşterisini iç
 
 Neden içinin rahat olabileceğini kısaca anlatayım ([beni ve ajansı daha yakından tanı](/hakkimizda/)):
 
-- **Fiyatlarımız açık.** Sosyal medya paketlerimiz aylık [15.000 TL, 27.000 TL ve 39.000 TL](/#biletler); sitede yazıyor, sürpriz yok.
+- **Teklifin sana özel.** WhatsApp'tan yazarsın, işletmene uygun paketi ve fiyatı oradan konuşuruz.
 - **Paran ajansta durmaz.** Reklam hesabı senin işletmenin adına açılır, reklam bütçesi senin kartından doğrudan Meta'ya, TikTok'a ya da Google'a ödenir. Harcamanın tamamını kendi panelinden görürsün.
 - **Her ay rapor.** Ne kadar harcandı, kaç kişiye ulaşıldı, kaç mesaj ya da satış geldi; hepsi anlaşılır bir raporla önüne gelir.
 - **Muhatabın belli.** Bir çağrı merkezine değil, doğrudan bize yazarsın: [0546 632 83 39](https://wa.me/905466328339).
@@ -428,7 +428,7 @@ def build_blog():
         if p.get("place"):
             schema.append({"@context": "https://schema.org", "@type": "Service", "name": f"{p['place']} Instagram reklamı ve sosyal medya yönetimi", "serviceType": "Sosyal medya reklam yönetimi",
                            "areaServed": {"@type": "City", "name": p["place"], "containedInPlace": {"@type": "AdministrativeArea", "name": p.get("province", p["category"])}},
-                           "provider": ORG_REF, "offers": {"@type": "AggregateOffer", "priceCurrency": "TRY", "lowPrice": "15000", "highPrice": "39000", "description": "Aylık sosyal medya ve reklam yönetimi paketleri (reklam bütçesi hariç)"},
+                           "provider": ORG_REF,
                            "url": SITE + p["url"]})
         head = f'<meta property="article:published_time" content="{p["date"]}"><meta property="article:modified_time" content="{p["updated"]}"><meta property="article:section" content="{esc(p["category"])}"><meta name="author" content="İsa Tosun">'
         write(f"blog/{p['slug']}/index.html", layout(title=p.get("seo_title") or f"{p['title']} | Noah Blog", desc=p["description"], path=p["url"], body=body, current="blog", schema=schema, og_type="article", og_image=og_url(p["slug"]), extra_head=head, progress=True))
@@ -509,11 +509,6 @@ def basvuru_html():
     return f"<p>Başvurunuzu yazılı olarak veya Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'de sayılan diğer yollarla yapabilirsiniz. Başvuruyu göndereceğiniz adresi öğrenmek için {TEL} numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>"
 
 
-def fiyat_notu():
-    kdv = {"dahil": " KDV dahildir.", "haric": " Fiyatlara KDV eklenir."}.get(str(KUNYE["kdv"]).strip().lower(), "")
-    return "Fiyatlar aylıktır." + kdv + " Reklam bütçesi dahil değildir."
-
-
 def build_pages(posts=()):
     pages = []
     for f in sorted((ROOT / "icerik/sayfalar").glob("*.html")):
@@ -523,7 +518,7 @@ def build_pages(posts=()):
         path = meta["path"]
         rel = [p for p in posts if p["cat_slug"] in meta.get("related", [])][:3]
         rel_html = ('<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><div style="display:grid;gap:20px"><p class="eyebrow mono"><span>Seyir <b>defterinden</b></span></p><h2 class="h2"><span class="serif">Okumadan geçme.</span>Reklam üzerine yazılar</h2></div><a class="btn ghost" href="/blog/" style="justify-self:start">Tüm yazılar <span class="arr">→</span></a></div><div class="related-posts">' + "".join(card(p, h="h3") for p in rel) + '</div></div></section>') if rel else ""
-        body = body.replace("<!--RELATED-->", rel_html).replace("<!--KUNYE-->", kunye_html()).replace("<!--BASVURU-->", basvuru_html()).replace("<!--FIYAT-->", fiyat_notu())
+        body = body.replace("<!--RELATED-->", rel_html).replace("<!--KUNYE-->", kunye_html()).replace("<!--BASVURU-->", basvuru_html())
         meta["schema"] = meta.get("schema", []) + faq_ld(body) + ([crumbs_ld(meta["breadcrumbs"])] if meta.get("breadcrumbs") else [])
         write(path.lstrip("/") + "index.html", layout(title=meta["title"], desc=meta["description"], path=path, body=body, current=meta.get("current"), schema=meta.get("schema", []), body_class=meta.get("body_class", "")))
         pages.append(meta)
@@ -540,7 +535,7 @@ def inject_home(posts):
     s2, n = re.subn(r"/\*POSTS\*/.*?/\*/POSTS\*/", lambda _: new, s, flags=re.S)
     if n != 1:
         raise SystemExit("index.html içinde /*POSTS*/ işareti bulunamadı")
-    s2 = _fill(prerender_home(s2, posts), "fiyat", fiyat_notu())
+    s2 = prerender_home(s2, posts)
     idx.write_text(s2, encoding="utf-8")
 
 
@@ -586,7 +581,7 @@ def prerender_home(s, posts):
         for x in packs:
             stamp = '<span class="stamp mono">En çok tercih edilen</span>' if x.get("pro") else ""
             lis = "".join(f"<li><span>{t}</span></li>" for t in x["f"])
-            parts.append(f'<article class="ticket {"pro" if x.get("pro") else ""}">{stamp}<div class="t-top"><div class="t-name"><i aria-hidden="true"></i><h3>{x["n"]}<small>{x["sub"]}</small></h3></div><div class="t-gate mono">Kapı<b>{x["gate"]}</b></div></div><div class="t-price"><strong>{x["p"]}.<span>000</span> TL</strong><em class="mono">/ ay</em></div><ul class="feat">{lis}</ul><a class="btn t-cta" href="#kara" data-pick="{x["id"]}">Bu rotayı seç <span class="arr">→</span></a></article>')
+            parts.append(f'<article class="ticket {"pro" if x.get("pro") else ""}">{stamp}<div class="t-top"><div class="t-name"><i aria-hidden="true"></i><h3>{x["n"]}<small>{x["sub"]}</small></h3></div><div class="t-gate mono">Kapı<b>{x["gate"]}</b></div></div><ul class="feat">{lis}</ul><a class="btn t-cta" href="https://wa.me/{WA}?text={quote("Merhaba, " + x["n"] + " paketi hakkında bilgi ve fiyat almak istiyorum.")}" target="_blank" rel="noopener" data-wapkg="{x["id"]}">WhatsApp\'tan fiyat al <span class="arr">→</span></a></article>')
         s = _fill(s, "tickets", "".join(parts))
     h = "".join(f'<a class="entry" href="{p["url"]}"><div class="meta mono"><span>{esc(p["category"])}</span><span>{tr_date(p["date"])} · {p["minutes"]} dk</span></div><h3>{esc(p["title"])}</h3><p>{esc(p["excerpt"])}</p><span class="read mono">Oku <i></i> →</span></a>' for p in posts[:4])
     s = _fill(s, "log", h)
@@ -608,11 +603,11 @@ def build_llms(posts, cats, pages):
         "- Konum: Şırnak, Türkiye. Hizmet bölgesi: Güneydoğu Anadolu ve Türkiye geneli (uzaktan; WhatsApp ve görüntülü görüşme ile)",
         "- Kurucu: İsa Tosun — görsel iletişim tasarımcısı, Mehmet Akif Ersoy Üniversitesi Görsel İletişim Tasarımı mezunu. Portfolyo: " + BEHANCE,
         "- İletişim: telefon ve WhatsApp 0546 632 83 39 (+90 546 632 83 39)",
-        "- Sosyal medya paketleri (aylık, reklam bütçesi hariç): START 15.000 TL, PRO 27.000 TL, PREMIUM 360° 39.000 TL",
+        "- Sosyal medya paketleri (aylık, reklam bütçesi hariç): START, PRO, PREMIUM 360°. Fiyat teklifi WhatsApp'tan alınır: 0546 632 83 39",
         "- Reklam bütçesi müşterinin kendi ödeme yöntemiyle doğrudan Meta, TikTok veya Google'a ödenir; reklam hesapları müşterinin işletmesi adına açılır; her ay rapor verilir.",
         "",
         "## Ana sayfalar",
-        f"- [Ana sayfa]({SITE}/): Hizmetler, sosyal medya paketleri ve fiyatlar, çalışma süreci, sık sorulan sorular, iletişim",
+        f"- [Ana sayfa]({SITE}/): Hizmetler, sosyal medya paketleri, çalışma süreci, sık sorulan sorular, iletişim",
     ]
     lines += [f"- [{pg['title']}]({SITE}{pg['path']}): {pg['description']}" for pg in pages]
     lines.append(f"- [Blog]({SITE}/blog/): Sosyal medya, reklam ve marka rehberleri; Güneydoğu'nun il ve ilçeleri için yerel Instagram reklamı rehberleri")
